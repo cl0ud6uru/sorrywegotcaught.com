@@ -1,4 +1,52 @@
 {
+  "61-1": {
+    "topic": "Nov. 8 · First apology to staff",
+    "excerpt": "I owe my family and all of you an apology.",
+    "open_url": "https://nvidianews.nvidia.com/news/a-message-to-our-company",
+    "checked": "2026-12-30"
+  },
+  "61-2": {
+    "topic": "Nov. 23 · Back at Nvidia after resigning Nov. 12",
+    "excerpt": "terribly sorry for putting all of you through all of this",
+    "open_url": "https://www.theguardian.com/technology/2026/nov/24/jensen-huang-nvidia-apologizes-staff",
+    "checked": "2026-12-30"
+  },
+  "61-3": {
+    "topic": "Nov. 27 · Bloomberg’s report, as summarized by TechCrunch",
+    "excerpt": "Nvidia’s Blackwell AI chips spotted in a Shanghai data center",
+    "open_url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "checked": "2026-12-30"
+  },
+  "61-4": {
+    "topic": "Nov. 27 · The GB300 server rack",
+    "excerpt": "As Bloomberg notes, Jensen Huang once claimed GB300 racks are too big to smuggle.",
+    "open_url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
+    "checked": "2026-12-30"
+  },
+  "61-5": {
+    "topic": "Dec. 1 · Huang’s opening remarks",
+    "excerpt": "I take full responsibility for these mistakes. I am deeply sorry.",
+    "open_url": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf",
+    "checked": "2026-12-30"
+  },
+  "61-6": {
+    "topic": "Dec. 10 · What the security apology covered",
+    "excerpt": "his use of his personal devices while visiting China",
+    "open_url": "https://www.pbs.org/newshour/politics/jensen-huang-returns-to-capitol-hill-as-probes-deepen-into-ai-chip-sales",
+    "checked": "2026-12-30"
+  },
+  "61-7": {
+    "topic": "Dec. 10 · On chip diversion, in the same statement",
+    "excerpt": "Recent reporting appears to confirm that, regrettably, NVIDIA chips have been diverted to China.",
+    "open_url": "https://www.courthousenews.com/wp-content/uploads/2026/12/jensen-huang-house-intel-cmte-opening-statement.pdf",
+    "checked": "2026-12-30"
+  },
+  "61-8": {
+    "topic": "Dec. 21 · Year-end memo to employees",
+    "excerpt": "I let you down. I deeply regret my personal failings and the pain they brought you.",
+    "open_url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850",
+    "checked": "2026-12-30"
+  },
   "01-1": {
     "topic": "Wang, at the retreat",
     "excerpt": "Humans are so stupid. AI is definitely going to be better at building businesses than humans.",

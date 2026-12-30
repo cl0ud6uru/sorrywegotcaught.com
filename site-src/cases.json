@@ -15,6 +15,57 @@
   },
   "cases": [
     {
+      "number": 61,
+      "company": "Nvidia",
+      "person": "Jensen Huang",
+      "date": "10 Dec 2026",
+      "incident": "Used his own devices in China. Said he hadn’t secured them properly.",
+      "response": "“I should have been more careful. I’m sorry.”",
+      "stamp": "Didn’t think she was a spy",
+      "receipt": "“I did not believe she was a Chinese intelligence asset or a spy.” — Jensen Huang, House interview, Dec. 1",
+      "tags": [
+        "should-have",
+        "deeply-sorry",
+        "on-me"
+      ],
+      "note": "Huang apologized to the House Intelligence Committee for his handling of his devices and his relationship with a businesswoman U.S. officials suspected of spying for Beijing. China denied the allegation. Huang said he’d seen no evidence his devices were compromised. Separately, he’d called Nvidia’s server racks too big to smuggle. Bloomberg reported a GB300 rack in Shanghai. The reporting didn’t establish how it got there or tie its arrival to the relationship.",
+      "apologyDate": "2026-12-10",
+      "sources": [
+        {
+          "id": "61-1",
+          "label": "Nvidia · Staff memo"
+        },
+        {
+          "id": "61-2",
+          "label": "The Guardian"
+        },
+        {
+          "id": "61-3",
+          "label": "TechCrunch · Amanda Silberling"
+        },
+        {
+          "id": "61-4",
+          "label": "Engadget"
+        },
+        {
+          "id": "61-5",
+          "label": "U.S. House · Interview transcript, p. 14"
+        },
+        {
+          "id": "61-6",
+          "label": "Associated Press via PBS · Lisa Mascaro"
+        },
+        {
+          "id": "61-7",
+          "label": "Jensen Huang · Written statement, p. 1"
+        },
+        {
+          "id": "61-8",
+          "label": "NBC News"
+        }
+      ]
+    },
+    {
       "number": 1,
       "company": "Meta",
       "person": "Alexandr Wang",
