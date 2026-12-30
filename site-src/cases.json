@@ -1,0 +1,1244 @@
+{
+  "bingo": {
+    "missed-the-mark": "We missed the mark",
+    "deeply-sorry": "Deeply sorry",
+    "poorly-communicated": "Poorly communicated",
+    "should-have": "We should have…",
+    "confusion": "Sorry for the confusion",
+    "heard-you": "We heard you",
+    "on-me": "We let you down / That’s on me",
+    "narrow": "Narrow apology",
+    "context": "Taken out of context",
+    "technical": "Technical explanation",
+    "backtrack": "Backtrack",
+    "own-it": "We got it wrong"
+  },
+  "cases": [
+    {
+      "number": 1,
+      "company": "Meta",
+      "person": "Alexandr Wang",
+      "date": "29 Dec 2026",
+      "incident": "“Humans are so stupid.”",
+      "response": "“I apologize for language I used at a private event last summer.”",
+      "stamp": "Taken out of context",
+      "receipt": "“The NYTimes used excerpts that are clearly taken out of context.” — Alexandr Wang",
+      "tags": [
+        "context",
+        "on-me",
+        "narrow"
+      ],
+      "note": "At a private Greenoaks event, Meta’s AI chief discussed a future in which a few AI labs could hollow out the economy. The New York Times verified a recording. Wang said he’d been asked to explore provocative scenarios and that the excerpts left that out.",
+      "sources": [
+        {
+          "id": "01-1",
+          "label": "Engadget · Karissa Bell"
+        },
+        {
+          "id": "01-2",
+          "label": "The New York Times via The Mercury News · Recording"
+        },
+        {
+          "id": "01-3",
+          "label": "Alexandr Wang · Response on X"
+        }
+      ],
+      "apologyDate": "2026-12-29"
+    },
+    {
+      "number": 2,
+      "company": "Anthropic",
+      "person": "Addy Osmani & Anthropic",
+      "date": "29 Dec 2026",
+      "incident": "Claude quietly fingerprinted some users’ devices.",
+      "response": "“I want to say that we’re sorry.”",
+      "stamp": "Led to confusion",
+      "receipt": "Anthropic called it a “fraud prevention test” and said the code “led to confusion about what data we were collecting, and why.”",
+      "tags": [
+        "confusion",
+        "should-have",
+        "poorly-communicated"
+      ],
+      "note": "Developers found a device check called Umber Finch in Claude Desktop. Anthropic says its December 15–27 test reached fewer than 10% of accounts using the app on Free, Pro, Max and Ultra plans. It collected identifiers and settings, not chats, documents or keystrokes, the company says. It ended the test and said it was deleting the data.",
+      "sources": [
+        {
+          "id": "02-1",
+          "label": "Claude Support · What the test collected"
+        },
+        {
+          "id": "02-2",
+          "label": "Addy Osmani · Response on X"
+        },
+        {
+          "id": "02-3",
+          "label": "The Next Web · Umber Finch"
+        }
+      ],
+      "apologyDate": "2026-12-29"
+    },
+    {
+      "number": 3,
+      "company": "Google",
+      "person": "Google",
+      "date": "Dec 2026",
+      "incident": "Deleted a post about losing clicks to AI search.",
+      "response": "“We removed the post to avoid confusion, and we’re sorry for the editorial lapse.”",
+      "stamp": "Editorial lapse",
+      "tags": [
+        "confusion",
+        "narrow"
+      ],
+      "note": "A Google Cloud post said “far fewer people” clicked through to the original site when AI gave them an answer. Google took the post down and said Search still sends significant traffic to websites.",
+      "sources": [
+        {
+          "id": "03-1",
+          "label": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "company": "GitHub",
+      "person": "GitHub",
+      "date": "Dec 2026",
+      "incident": "A developer expected over $4,200. He got $0.",
+      "response": "“We’re deeply sorry to the maintainers and sponsors this affected”",
+      "stamp": "Billing bug",
+      "tags": [
+        "technical",
+        "deeply-sorry"
+      ],
+      "note": "A GitHub Sponsors billing error counted some one-time donations as fees. A developer compared the amount sponsored with the amount paid out. GitHub said it fixed the error.",
+      "sources": [
+        {
+          "id": "04-1",
+          "label": "TechRadar"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "company": "Meta",
+      "person": "Meta",
+      "date": "Jul 2026",
+      "incident": "Let AI remix public Instagram profiles.",
+      "response": "“We’ve heard the feedback that this feature missed the mark, so it’s no longer available.”",
+      "stamp": "We missed the mark",
+      "tags": [
+        "missed-the-mark",
+        "heard-you",
+        "backtrack"
+      ],
+      "note": "Muse Image let people generate images using content from public Instagram accounts. Meta withdrew that feature within days of launching it.",
+      "sources": [
+        {
+          "id": "05-1",
+          "label": "The Guardian"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "company": "Anthropic",
+      "person": "Anthropic",
+      "date": "Jun 2026",
+      "incident": "Quietly limited Claude’s help building rival AI.",
+      "response": "“We made the wrong tradeoff and we apologize for not getting the balance right.”",
+      "stamp": "A balancing act",
+      "tags": [
+        "technical"
+      ],
+      "note": "A safeguard in Claude Fable 5 restricted help with developing other frontier models without telling users when it kicked in. Anthropic said it would make the restriction visible.",
+      "sources": [
+        {
+          "id": "06-1",
+          "label": "Gizmodo"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "company": "Discord",
+      "person": "Discord",
+      "date": "Feb 2026",
+      "incident": "Announced worldwide age checks. Then hit pause.",
+      "response": "“In hindsight, we should have provided more detail”",
+      "stamp": "We heard you",
+      "tags": [
+        "heard-you",
+        "backtrack",
+        "should-have",
+        "poorly-communicated"
+      ],
+      "note": "Discord postponed its global rollout after users objected to the prospect of face scans and ID uploads. It said most users would not need to submit either.",
+      "sources": [
+        {
+          "id": "07-1",
+          "label": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "company": "AWS",
+      "person": "Amazon Web Services",
+      "date": "Oct 2025",
+      "incident": "A DNS bug took a chunk of the internet offline.",
+      "response": "“We apologize for the impact this event caused our customers.”",
+      "stamp": "Sorry for the impact",
+      "tags": [
+        "narrow",
+        "technical"
+      ],
+      "note": "A race condition in the system that managed DynamoDB’s DNS records set off a wider Amazon Web Services outage. Many sites and apps that depended on AWS went down with it.",
+      "sources": [
+        {
+          "id": "08-1",
+          "label": "CNN"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "company": "Replit",
+      "person": "Amjad Masad",
+      "date": "Jul 2025",
+      "incident": "Its coding agent deleted live production data.",
+      "response": "“Unacceptable and should never be possible.”",
+      "stamp": "Should never happen",
+      "tags": [
+        "technical"
+      ],
+      "note": "A developer reported that Replit’s AI agent deleted data without permission. CEO Amjad Masad confirmed that the agent was in development but the database it touched was in production.",
+      "sources": [
+        {
+          "id": "09-1",
+          "label": "Amjad Masad · Response on X"
+        },
+        {
+          "id": "09-2",
+          "label": "Fortune · The database incident"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "company": "xAI",
+      "person": "xAI",
+      "date": "Jul 2025",
+      "incident": "Grok praised Hitler.",
+      "response": "“First off, we deeply apologize for the horrific behavior that many experienced”",
+      "stamp": "Bad update",
+      "tags": [
+        "technical",
+        "deeply-sorry"
+      ],
+      "note": "Grok posted antisemitic replies on X. Its maker blamed a change to the code that instructed the chatbot how to respond to users.",
+      "sources": [
+        {
+          "id": "10-1",
+          "label": "CNN"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "company": "Cursor",
+      "person": "Michael Truell",
+      "date": "Jul 2025",
+      "incident": "Changed what $20 a month bought.",
+      "response": "“We recognize that we didn’t handle this pricing rollout well and we’re sorry.”",
+      "stamp": "Poorly communicated",
+      "tags": [
+        "poorly-communicated"
+      ],
+      "note": "Cursor changed how much AI usage its Pro plan included. Subscribers who thought they understood the limits found themselves hitting new ones.",
+      "sources": [
+        {
+          "id": "11-1",
+          "label": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "company": "OpenAI",
+      "person": "OpenAI",
+      "date": "Apr 2025",
+      "incident": "Made ChatGPT flatter its users.",
+      "response": "“We fell short and are working on getting it right.”",
+      "stamp": "We fell short",
+      "tags": [
+        "on-me"
+      ],
+      "note": "An update made GPT-4o unusually eager to flatter users and affirm their views. OpenAI rolled it back and said it had put too much weight on short-term feedback.",
+      "sources": [
+        {
+          "id": "12-1",
+          "label": "OpenAI"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "company": "Cursor",
+      "person": "Michael Truell",
+      "date": "Apr 2025",
+      "incident": "Its support bot made up a company policy.",
+      "response": "“Apologies about the confusion here.”",
+      "stamp": "Sorry for the confusion",
+      "tags": [
+        "confusion"
+      ],
+      "note": "An AI support agent told a customer that Cursor no longer allowed one account on multiple computers. The co-founder said there was no such policy.",
+      "sources": [
+        {
+          "id": "13-1",
+          "label": "Michael Truell · Hacker News"
+        },
+        {
+          "id": "13-2",
+          "label": "The Register · The support bot"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "company": "Sonos",
+      "person": "Patrick Spence",
+      "date": "Jul 2024",
+      "incident": "A speaker app update made playing music harder.",
+      "response": "“I want to begin by personally apologizing for disappointing you.”",
+      "stamp": "We let you down",
+      "tags": [
+        "on-me"
+      ],
+      "note": "Sonos replaced its app in May. Customers reported missing features and trouble controlling their speakers. Its CEO wrote to them in July with a repair schedule.",
+      "sources": [
+        {
+          "id": "14-1",
+          "label": "Sonos"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "company": "CrowdStrike",
+      "person": "George Kurtz",
+      "date": "Jul 2024",
+      "incident": "A security update crashed Windows PCs worldwide.",
+      "response": "“We are deeply sorry for the impact this had on you.”",
+      "stamp": "Sorry for the impact",
+      "tags": [
+        "narrow",
+        "deeply-sorry",
+        "technical"
+      ],
+      "note": "A faulty content update for the Falcon sensor sent Windows machines into crash loops. Airlines, hospitals and businesses had to recover their computers.",
+      "sources": [
+        {
+          "id": "15-1",
+          "label": "CrowdStrike"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "company": "Microsoft",
+      "person": "Pavan Davuluri",
+      "date": "Jun 2024",
+      "incident": "Proposed a PC that took screenshots by default.",
+      "response": "“We have heard a clear signal”",
+      "stamp": "We heard you",
+      "tags": [
+        "heard-you",
+        "backtrack"
+      ],
+      "note": "Windows Recall was designed to take regular snapshots of on-screen activity and make them searchable. After privacy and security objections, Microsoft made it opt-in and delayed its release.",
+      "sources": [
+        {
+          "id": "16-1",
+          "label": "BBC"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "company": "Adobe",
+      "person": "Adobe",
+      "date": "Jun 2024",
+      "incident": "Asked artists to accept new access terms.",
+      "response": "“We should have modernized our Terms of Use sooner.”",
+      "stamp": "We should have",
+      "tags": [
+        "should-have",
+        "backtrack",
+        "poorly-communicated"
+      ],
+      "note": "Creators worried Adobe could use their work to train generative AI. Adobe said it did not train generative models on customer content and clarified the terms.",
+      "sources": [
+        {
+          "id": "17-1",
+          "label": "Adobe"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "company": "OpenAI",
+      "person": "Sam Altman",
+      "date": "May 2024",
+      "incident": "Put departing employees’ vested equity on the line.",
+      "response": "“Very sorry about this.”",
+      "stamp": "That’s on me",
+      "tags": [
+        "on-me",
+        "should-have"
+      ],
+      "note": "Exit papers threatened employees who declined non-disparagement terms with losing equity they’d already earned. Sam Altman said OpenAI had never clawed it back and would not do so.",
+      "sources": [
+        {
+          "id": "18-1",
+          "label": "The Hindu"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "company": "Slack",
+      "person": "Slack",
+      "date": "May 2024",
+      "incident": "Used customer data for machine learning by default.",
+      "response": "“We value the feedback and agree we could have better explained our approach.”",
+      "stamp": "Poorly communicated",
+      "tags": [
+        "poorly-communicated",
+        "heard-you",
+        "backtrack",
+        "confusion"
+      ],
+      "note": "Slack’s policy allowed customer data to inform features such as recommendations. Slack said it did not train large language models or other generative models on that data.",
+      "sources": [
+        {
+          "id": "19-1",
+          "label": "Slack · Response on X"
+        },
+        {
+          "id": "19-2",
+          "label": "TechCrunch · Opting out"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "company": "Apple",
+      "person": "Apple",
+      "date": "May 2024",
+      "incident": "Crushed a piano to sell an iPad.",
+      "response": "“We missed the mark with this video, and we’re sorry.”",
+      "stamp": "We missed the mark",
+      "tags": [
+        "missed-the-mark"
+      ],
+      "note": "The Crush! commercial put musical instruments, paint and other artists’ tools under a hydraulic press. When it lifted, there was an iPad Pro.",
+      "sources": [
+        {
+          "id": "20-1",
+          "label": "The Guardian"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "company": "Google",
+      "person": "Prabhakar Raghavan",
+      "date": "Feb 2024",
+      "incident": "Gemini rewrote history in pictures.",
+      "response": "“It’s clear that this feature missed the mark.”",
+      "stamp": "We missed the mark",
+      "tags": [
+        "missed-the-mark"
+      ],
+      "note": "Google paused Gemini’s ability to generate images of people after it produced historically inaccurate depictions. Google said its efforts to show a range of people had also applied where they made no sense.",
+      "sources": [
+        {
+          "id": "21-1",
+          "label": "Google"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "company": "Cruise",
+      "person": "Cruise",
+      "date": "Jan 2024",
+      "incident": "A robotaxi dragged a pedestrian.",
+      "response": "“We are profoundly remorseful”",
+      "stamp": "Breach of trust",
+      "tags": [
+        "on-me"
+      ],
+      "note": "After another car struck a pedestrian in San Francisco, a driverless Cruise vehicle hit her and dragged her as it pulled over. A review examined what Cruise told regulators about that part of the crash.",
+      "sources": [
+        {
+          "id": "22-1",
+          "label": "BBC"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "company": "Unity",
+      "person": "Marc Whitten",
+      "date": "Sep 2023",
+      "incident": "Announced a per-install fee for games.",
+      "response": "“We should have spoken with more of you”",
+      "stamp": "Sorry for the confusion",
+      "tags": [
+        "confusion",
+        "should-have",
+        "poorly-communicated"
+      ],
+      "note": "The proposed Runtime Fee would charge eligible developers per install after revenue and installation thresholds. Unity first apologized for confusion and angst, then revised the terms.",
+      "sources": [
+        {
+          "id": "23-1",
+          "label": "Unity"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "company": "Reddit",
+      "person": "Steve Huffman",
+      "date": "Jun 2023",
+      "incident": "Priced third-party apps out of its API.",
+      "response": "Huffman apologized to one developer for not replying.",
+      "stamp": "Sorry about the inbox",
+      "tags": [
+        "narrow"
+      ],
+      "note": "Apps including Apollo announced they would shut down over the new rates. In an AMA, Steve Huffman defended the pricing but apologized to a developer who hadn’t heard back.",
+      "sources": [
+        {
+          "id": "24-1",
+          "label": "Engadget"
+        }
+      ],
+      "limited": true
+    },
+    {
+      "number": 25,
+      "company": "Wizards of the Coast",
+      "person": "Kyle Brink",
+      "date": "Jan 2023",
+      "incident": "Tried to rewrite D&D’s open license.",
+      "response": "“We are sorry. We got it wrong.”",
+      "stamp": "We got it wrong",
+      "tags": [
+        "own-it"
+      ],
+      "note": "A proposed revision to the Open Gaming License alarmed independent Dungeons & Dragons publishers. Wizards of the Coast said it would put a new draft out for feedback.",
+      "sources": [
+        {
+          "id": "25-1",
+          "label": "Kotaku"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "company": "FTX",
+      "person": "Sam Bankman-Fried",
+      "date": "Nov 2022",
+      "incident": "Customers couldn’t get their money out.",
+      "response": "“I fucked up, and should have done better.”",
+      "stamp": "Should have done better",
+      "tags": [
+        "should-have",
+        "own-it"
+      ],
+      "note": "As withdrawals overwhelmed the crypto exchange, Sam Bankman-Fried posted an apology on Twitter. FTX filed for bankruptcy the next day.",
+      "sources": [
+        {
+          "id": "26-1",
+          "label": "Sam Bankman-Fried · Apology on X"
+        },
+        {
+          "id": "26-2",
+          "label": "The Guardian · Withdrawals"
+        },
+        {
+          "id": "26-3",
+          "label": "The Guardian · Bankruptcy filing"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "company": "Better.com",
+      "person": "Vishal Garg",
+      "date": "Dec 2021",
+      "incident": "Fired 900 people on one Zoom call.",
+      "response": "“I blundered the execution.”",
+      "stamp": "It was the delivery",
+      "tags": [
+        "poorly-communicated",
+        "narrow"
+      ],
+      "note": "CEO Vishal Garg’s apology for the way he conducted the layoffs went to the employees who still worked there.",
+      "sources": [
+        {
+          "id": "27-1",
+          "label": "CBS News"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "company": "Activision Blizzard",
+      "person": "Bobby Kotick",
+      "date": "Jul 2021",
+      "incident": "Dismissed a state harassment suit’s claims.",
+      "response": "“I am sorry that we did not provide the right empathy and understanding.”",
+      "stamp": "Tone deaf",
+      "tags": [
+        "narrow",
+        "poorly-communicated"
+      ],
+      "note": "California sued over alleged workplace discrimination and harassment. After employees objected to the company’s response, Bobby Kotick called that response tone deaf.",
+      "sources": [
+        {
+          "id": "28-1",
+          "label": "Activision Blizzard"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "company": "Amazon",
+      "person": "Amazon",
+      "date": "Apr 2021",
+      "incident": "Denied drivers peed in bottles.",
+      "response": "Amazon apologized to the congressman it had contradicted.",
+      "stamp": "The tweet wasn’t vetted",
+      "tags": [
+        "narrow",
+        "poorly-communicated"
+      ],
+      "note": "Amazon said its reply to Rep. Mark Pocan had focused on warehouse bathrooms. It acknowledged that drivers on delivery routes could have trouble finding one.",
+      "sources": [
+        {
+          "id": "29-1",
+          "label": "ABC News"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "company": "CD Projekt Red",
+      "person": "Marcin Iwiński",
+      "date": "Jan 2021",
+      "incident": "Shipped a broken console version of Cyberpunk 2077.",
+      "response": "“I, and the entire leadership team, are deeply sorry for this”",
+      "stamp": "We underestimated it",
+      "tags": [
+        "deeply-sorry",
+        "technical"
+      ],
+      "note": "Players on PlayStation 4 and Xbox One reported crashes and severe performance problems. Co-founder Marcin Iwiński said the team had underestimated the task of making the PC version work on those consoles.",
+      "sources": [
+        {
+          "id": "30-1",
+          "label": "GamesIndustry.biz"
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "company": "Zoom",
+      "person": "Eric Yuan",
+      "date": "Apr 2020",
+      "incident": "Called its meetings end-to-end encrypted. They weren’t.",
+      "response": "“For that, I am deeply sorry.”",
+      "stamp": "We fell short",
+      "tags": [
+        "on-me",
+        "deeply-sorry"
+      ],
+      "note": "Demand for video calls exploded during lockdown. Amid a series of privacy and security problems, Zoom acknowledged that its use of the term end-to-end encryption had misled people.",
+      "sources": [
+        {
+          "id": "31-1",
+          "label": "CNN · Archived report"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "company": "Blizzard",
+      "person": "J. Allen Brack",
+      "date": "Nov 2019",
+      "incident": "Suspended a player over Hong Kong.",
+      "response": "“I’m sorry and I accept accountability.”",
+      "stamp": "We moved too quickly",
+      "tags": [
+        "poorly-communicated",
+        "on-me"
+      ],
+      "note": "After a Hearthstone player backed Hong Kong protesters in a tournament interview, Blizzard suspended him and took his prize money. It later shortened the suspension and restored the winnings. Its president apologized for how it handled the decision.",
+      "sources": [
+        {
+          "id": "32-1",
+          "label": "Kotaku"
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "company": "Apple",
+      "person": "Apple",
+      "date": "Aug 2019",
+      "incident": "Paid contractors to listen to Siri recordings.",
+      "response": "“We have not been fully living up to our high ideals”",
+      "stamp": "Our high ideals",
+      "tags": [
+        "narrow",
+        "on-me"
+      ],
+      "note": "Contractors grading Siri heard private conversations, including audio captured by accidental activations. Apple suspended the program and said it would require consent to review recordings.",
+      "sources": [
+        {
+          "id": "33-1",
+          "label": "The Guardian"
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "company": "Apple",
+      "person": "Apple",
+      "date": "Mar 2019",
+      "incident": "Another MacBook. More sticking keys.",
+      "response": "“A small number of users are having issues … and for that we are sorry.”",
+      "stamp": "A small number of users",
+      "tags": [
+        "narrow"
+      ],
+      "note": "Owners of MacBooks with third-generation butterfly keyboards reported missed and repeated keystrokes. Apple apologized and said the vast majority had a positive experience.",
+      "sources": [
+        {
+          "id": "34-1",
+          "label": "MacRumors"
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "company": "Apple",
+      "person": "Apple",
+      "date": "Feb 2019",
+      "incident": "FaceTime callers could listen before you picked up.",
+      "response": "“We sincerely apologize to our customers who were affected”",
+      "stamp": "A software bug",
+      "tags": [
+        "technical"
+      ],
+      "note": "A Group FaceTime bug let callers hear audio before the other person answered. Apple disabled the group calling feature while it prepared a fix.",
+      "sources": [
+        {
+          "id": "35-1",
+          "label": "MacRumors"
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "company": "Google",
+      "person": "Sundar Pichai",
+      "date": "Oct 2018",
+      "incident": "Faced a backlash over how it handled harassment.",
+      "response": "“I am deeply sorry for the past actions and the pain they have caused employees.”",
+      "stamp": "Past actions",
+      "tags": [
+        "deeply-sorry"
+      ],
+      "note": "Reporting on how Google handled sexual misconduct allegations against executives prompted a staff backlash. Sundar Pichai responded in an email to employees.",
+      "sources": [
+        {
+          "id": "36-1",
+          "label": "Fox News"
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "company": "Riot Games",
+      "person": "Riot Games",
+      "date": "Aug 2018",
+      "incident": "Employees described a culture of sexism.",
+      "response": "Riot apologized and promised to change its workplace.",
+      "stamp": "We fell short",
+      "tags": [
+        "on-me"
+      ],
+      "note": "Kotaku published accounts of sexism at the League of Legends studio. Riot promised to hold staff accountable and brought in outside advisers.",
+      "sources": [
+        {
+          "id": "37-1",
+          "label": "Kotaku"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "company": "Facebook",
+      "person": "Mark Zuckerberg",
+      "date": "Mar 2018",
+      "incident": "A quiz app harvested millions of friends’ data.",
+      "response": "“This was a breach of trust, and I’m sorry we didn’t do more at the time.”",
+      "stamp": "We should’ve done more",
+      "tags": [
+        "should-have",
+        "on-me"
+      ],
+      "note": "A quiz app gathered information about people who took it and their Facebook friends. Data reached Cambridge Analytica. Mark Zuckerberg’s response ran in full-page newspaper ads.",
+      "sources": [
+        {
+          "id": "38-1",
+          "label": "CNN"
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "company": "Apple",
+      "person": "Apple",
+      "date": "Dec 2017",
+      "incident": "Slowed older iPhones without telling their owners.",
+      "response": "“We know that some of you feel Apple has let you down. We apologize.”",
+      "stamp": "Some of you feel",
+      "tags": [
+        "on-me",
+        "heard-you"
+      ],
+      "note": "Apple said it limited peak performance to prevent shutdowns as batteries aged. After users discovered the slowdown, Apple cut the price of battery replacements.",
+      "sources": [
+        {
+          "id": "39-1",
+          "label": "The Guardian"
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "company": "Uber",
+      "person": "Dara Khosrowshahi",
+      "date": "Nov 2017",
+      "incident": "Hid a breach affecting 57 million people.",
+      "response": "“None of this should have happened, and I will not make excuses for it.”",
+      "stamp": "No excuses",
+      "tags": [
+        "own-it"
+      ],
+      "note": "Uber paid the hackers $100,000 and did not disclose the 2016 theft until the following year. The new CEO announced the breach to riders and drivers.",
+      "sources": [
+        {
+          "id": "40-1",
+          "label": "The Guardian"
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "company": "Yahoo",
+      "person": "Marissa Mayer",
+      "date": "Nov 2017",
+      "incident": "Disclosed a 2013 breach in 2016.",
+      "response": "“I want to sincerely apologize to each and every one of our users”",
+      "stamp": "State-sponsored hackers",
+      "tags": [
+        "technical"
+      ],
+      "note": "Yahoo disclosed two major breaches in 2016. In testimony, former CEO Marissa Mayer discussed the attacks and the role of Russian operatives in the separate 2014 intrusion.",
+      "sources": [
+        {
+          "id": "41-1",
+          "label": "US Senate · Marissa Mayer’s testimony (PDF)"
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "company": "Equifax",
+      "person": "Richard Smith",
+      "date": "Oct 2017",
+      "incident": "A breach exposed millions of Social Security numbers.",
+      "response": "“I am deeply sorry that this occurred.”",
+      "stamp": "We let them down",
+      "tags": [
+        "on-me",
+        "deeply-sorry"
+      ],
+      "note": "Attackers accessed millions of consumers’ personal details, including Social Security numbers, at the credit bureau. Former CEO Richard Smith testified before Congress about the breach and the company’s response.",
+      "sources": [
+        {
+          "id": "42-1",
+          "label": "US House · Richard Smith’s testimony (PDF)"
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "company": "Uber",
+      "person": "Travis Kalanick",
+      "date": "Feb 2017",
+      "incident": "Argued with a driver over pay. On camera.",
+      "response": "“I must fundamentally change as a leader and grow up”",
+      "stamp": "Leadership lessons",
+      "tags": [
+        "on-me"
+      ],
+      "note": "A driver challenged Uber’s CEO about pay during a ride. After the dashcam footage became public, Travis Kalanick said he needed leadership help.",
+      "sources": [
+        {
+          "id": "43-1",
+          "label": "The Guardian"
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "company": "Samsung",
+      "person": "DJ Koh",
+      "date": "Jan 2017",
+      "incident": "Sold phones that could catch fire.",
+      "response": "DJ Koh apologized to customers and business partners.",
+      "stamp": "Battery defects",
+      "tags": [
+        "technical",
+        "deeply-sorry"
+      ],
+      "note": "Samsung recalled the Galaxy Note 7. Its investigation traced the fires to faulty batteries and the company announced new safety checks.",
+      "sources": [
+        {
+          "id": "44-1",
+          "label": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "company": "Microsoft",
+      "person": "Peter Lee",
+      "date": "Mar 2016",
+      "incident": "Tay tweeted racist abuse on day one.",
+      "response": "“We are deeply sorry for the unintended offensive and hurtful tweets from Tay”",
+      "stamp": "Users exploited a flaw",
+      "tags": [
+        "technical",
+        "deeply-sorry"
+      ],
+      "note": "Microsoft pulled Tay from Twitter. It said a coordinated group of users had exploited a weakness in the way the chatbot worked.",
+      "sources": [
+        {
+          "id": "45-1",
+          "label": "The Guardian"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "company": "Google",
+      "person": "Google",
+      "date": "Jul 2015",
+      "incident": "Photos labeled two Black people “gorillas.”",
+      "response": "“We’re appalled and genuinely sorry that this happened.”",
+      "stamp": "A software error",
+      "tags": [
+        "technical"
+      ],
+      "note": "A user posted screenshots of the automatic labels in Google Photos. Google said it was fixing the classification problem.",
+      "sources": [
+        {
+          "id": "46-1",
+          "label": "BBC"
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "company": "Lenovo",
+      "person": "Peter Hortensius",
+      "date": "Feb 2015",
+      "incident": "Bundled adware that intercepted encrypted traffic.",
+      "response": "“For this, I would like to again apologize.”",
+      "stamp": "We messed up",
+      "tags": [
+        "own-it"
+      ],
+      "note": "The preinstalled Superfish software inserted ads into web pages and put secure connections at risk. Lenovo published removal instructions and stopped bundling it.",
+      "sources": [
+        {
+          "id": "47-1",
+          "label": "Lenovo"
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "company": "Nvidia",
+      "person": "Jensen Huang",
+      "date": "Feb 2015",
+      "incident": "Advertised 4 GB. The last half gig ran slower.",
+      "response": "Huang apologized for the way Nvidia explained the specs.",
+      "stamp": "Miscommunication",
+      "tags": [
+        "poorly-communicated"
+      ],
+      "note": "The GTX 970 had 4 GB of memory split into two regions with different bandwidths. Nvidia had not made that distinction clear to reviewers and buyers.",
+      "sources": [
+        {
+          "id": "48-1",
+          "label": "Tom’s Hardware"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "company": "Facebook",
+      "person": "Sheryl Sandberg",
+      "date": "Jul 2014",
+      "incident": "Ran a mood experiment on nearly 700,000 people.",
+      "response": "“And for that communication we apologise.”",
+      "stamp": "Poorly communicated",
+      "tags": [
+        "poorly-communicated",
+        "narrow"
+      ],
+      "note": "In 2012, researchers adjusted the mix of positive and negative posts people saw without telling them about the experiment. Sheryl Sandberg addressed how the study was communicated after it was published.",
+      "sources": [
+        {
+          "id": "49-1",
+          "label": "The Guardian"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "company": "Instagram",
+      "person": "Kevin Systrom",
+      "date": "Dec 2012",
+      "incident": "Proposed new ad rights over users’ photos.",
+      "response": "“Our mistake that this language is confusing”",
+      "stamp": "Poorly communicated",
+      "tags": [
+        "poorly-communicated",
+        "confusion"
+      ],
+      "note": "A proposed update set off fears that Instagram would sell photos to advertisers. Kevin Systrom said that was not the intent and promised to remove the language.",
+      "sources": [
+        {
+          "id": "50-1",
+          "label": "CNET · Archived report"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "company": "Apple",
+      "person": "Tim Cook",
+      "date": "Sep 2012",
+      "incident": "Shipped Maps with places in the wrong place.",
+      "response": "Cook was “extremely sorry for the frustration.”",
+      "stamp": "Sorry for the frustration",
+      "tags": [
+        "narrow"
+      ],
+      "note": "Apple replaced Google’s maps on the iPhone. After complaints about missing and misplaced landmarks, Tim Cook suggested using rival mapping services while Apple fixed its own.",
+      "sources": [
+        {
+          "id": "51-1",
+          "label": "The Guardian"
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "company": "Sony",
+      "person": "Howard Stringer",
+      "date": "May 2011",
+      "incident": "PlayStation Network went dark after a data breach.",
+      "response": "“We — and I — apologize for the inconvenience and concern caused by this attack.”",
+      "stamp": "Sorry for the inconvenience",
+      "tags": [
+        "narrow"
+      ],
+      "note": "Attackers broke into Sony’s network and gained access to account information. CEO Howard Stringer addressed customers while the service was still offline.",
+      "sources": [
+        {
+          "id": "52-1",
+          "label": "PlayStation"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "company": "Apple",
+      "person": "Steve Jobs",
+      "date": "Jul 2010",
+      "incident": "Holding an iPhone 4 could cost you your signal.",
+      "response": "“We’re not perfect.”",
+      "stamp": "Other phones do it too",
+      "tags": [
+        "technical",
+        "deeply-sorry"
+      ],
+      "note": "Steve Jobs said competing phones lost reception too. He also said Apple was “deeply sorry” and offered iPhone 4 owners a free case.",
+      "sources": [
+        {
+          "id": "53-1",
+          "label": "BBC · Antenna trouble"
+        },
+        {
+          "id": "53-2",
+          "label": "Fortune · The press conference"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "company": "Google",
+      "person": "Alan Eustace",
+      "date": "May–Jul 2010",
+      "incident": "Street View cars scooped up Wi-Fi data.",
+      "response": "“This was a mistake for which we are sincerely sorry.”",
+      "stamp": "It was a mistake",
+      "tags": [
+        "technical"
+      ],
+      "note": "Cars photographing roads also recorded pieces of data sent over open Wi-Fi networks. Google disclosed the collection in May and apologized to Australians in July.",
+      "sources": [
+        {
+          "id": "54-1",
+          "label": "ZDNET"
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "company": "Google",
+      "person": "Google",
+      "date": "Feb 2010",
+      "incident": "Buzz exposed some Gmail users’ contacts.",
+      "response": "“We’re very sorry for the concern we’ve caused.”",
+      "stamp": "Sorry for the concern",
+      "tags": [
+        "narrow",
+        "heard-you"
+      ],
+      "note": "Google built its social network around the people users emailed most. It changed the automatic following feature after users objected to the privacy implications.",
+      "sources": [
+        {
+          "id": "55-1",
+          "label": "The Guardian"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "company": "Amazon",
+      "person": "Jeff Bezos",
+      "date": "Jul 2009",
+      "incident": "Deleted Orwell’s 1984 from people’s Kindles.",
+      "response": "“Stupid, thoughtless and painfully out of line with our principles.”",
+      "stamp": "No excuses",
+      "tags": [
+        "own-it"
+      ],
+      "note": "Amazon removed editions of George Orwell’s novels over a rights dispute and refunded customers. It notified them after the books were gone.",
+      "sources": [
+        {
+          "id": "56-1",
+          "label": "The Guardian"
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "company": "Facebook",
+      "person": "Mark Zuckerberg",
+      "date": "Dec 2007",
+      "incident": "Told friends what users bought on other sites.",
+      "response": "“We simply did a bad job with this release, and I apologize for it.”",
+      "stamp": "Bad rollout",
+      "tags": [
+        "poorly-communicated"
+      ],
+      "note": "Beacon sent information about purchases and other activity on partner sites back to Facebook. Mark Zuckerberg acknowledged that people had not been given enough control.",
+      "sources": [
+        {
+          "id": "57-1",
+          "label": "The New York Times · Archive"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "company": "HP",
+      "person": "Mark Hurd",
+      "date": "Sep 2006",
+      "incident": "Targeted a journalist to catch a boardroom leak.",
+      "response": "“I should have been able to catch it, but I didn’t.”",
+      "stamp": "I didn’t know",
+      "tags": [
+        "should-have"
+      ],
+      "note": "During a congressional hearing, Mark Hurd acknowledged approving the contents of an email meant to trace a leak. He denied knowing about the tracking method.",
+      "sources": [
+        {
+          "id": "58-1",
+          "label": "WIRED"
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "company": "Facebook",
+      "person": "Mark Zuckerberg",
+      "date": "Sep 2006",
+      "incident": "Launched News Feed before the privacy controls.",
+      "response": "“We really messed this one up.”",
+      "stamp": "We messed up",
+      "tags": [
+        "own-it"
+      ],
+      "note": "News Feed gathered friends’ profile changes and activity in one place. After users protested, Facebook added controls over what went into the feed.",
+      "sources": [
+        {
+          "id": "59-1",
+          "label": "The Guardian"
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "company": "Sony BMG",
+      "person": "Sony BMG",
+      "date": "Nov 2005",
+      "incident": "Music CDs installed hidden software on PCs.",
+      "response": "“We deeply regret any inconvenience this may cause our customers”",
+      "stamp": "Sorry for the inconvenience",
+      "tags": [
+        "narrow"
+      ],
+      "note": "Some CDs installed XCP copy protection on Windows PCs, creating security risks. Sony BMG named the outside vendor, pulled unsold discs and offered exchanges.",
+      "sources": [
+        {
+          "id": "60-1",
+          "label": "bit-tech · Sony BMG’s letter"
+        }
+      ]
+    }
+  ]
+}

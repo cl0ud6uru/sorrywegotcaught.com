@@ -1,0 +1,22 @@
+# Generated pages, local previews and test output
+/release*/
+/preview/
+/coverage/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# Do not commit research material, operator settings or credentials.
+/editorial/
+/originals/
+/ops/
+/backups/
+ledger.json
+.env*
+*.pem
+*.key
+*.p12
+*.log
+*.sqlite*
+*.pdf

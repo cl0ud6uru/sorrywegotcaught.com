@@ -1,0 +1,356 @@
+{
+  "01-1": {
+    "topic": "Wang, at the retreat",
+    "excerpt": "Humans are so stupid. AI is definitely going to be better at building businesses than humans.",
+    "open_url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+    "checked": "2026-12-30"
+  },
+  "01-2": {
+    "topic": "The recording",
+    "excerpt": "slowly hollowed out the entirety of human society and economy, kind of like slurping a bone marrow."
+  },
+  "01-3": {
+    "topic": "Wang’s response",
+    "excerpt": "It was totally dumb and wrong and that's on me."
+  },
+  "02-1": {
+    "topic": "The scope of the test",
+    "excerpt": "The test did not read your chats, documents, or anything you typed.",
+    "open_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "checked": "2026-12-30"
+  },
+  "02-2": {
+    "topic": "Osmani’s response",
+    "excerpt": "That wasn't okay at all, whatever our reasons were."
+  },
+  "02-3": {
+    "topic": "The discovery",
+    "excerpt": "Outside developers found the check first. It is called Umber Finch."
+  },
+  "03-1": {
+    "topic": "Google on referrals",
+    "excerpt": "Search drives significant traffic to millions of websites",
+    "open_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "checked": "2026-12-30"
+  },
+  "04-1": {
+    "topic": "GitHub Sponsors",
+    "excerpt": "The money simply landed in the wrong column, and the maintainer never saw it."
+  },
+  "05-1": {
+    "topic": "Meta on Muse Image",
+    "excerpt": "Our intent was to provide a useful creative tool and to give people control",
+    "open_url": "https://www.theguardian.com/technology/2026/jul/11/meta-ditches-muse-image-ai-feature-instagram-privacy",
+    "checked": "2026-12-30"
+  },
+  "06-1": {
+    "topic": "Anthropic on Fable 5",
+    "excerpt": "We’re changing Fable 5’s safeguards for frontier LLM development to make them visible.",
+    "open_url": "https://gizmodo.com/anthropic-apologizes-for-one-of-the-guardrails-on-its-fable-5-model-and-will-change-it-2000770365",
+    "checked": "2026-12-30"
+  },
+  "07-1": {
+    "topic": "Discord on age checks",
+    "excerpt": "In hindsight, we should have provided more detail about our intentions and how the process works.",
+    "open_url": "https://techcrunch.com/2026/02/24/discord-delays-global-rollout-of-age-verification-after-backlash/",
+    "checked": "2026-12-30"
+  },
+  "08-1": {
+    "topic": "AWS outage",
+    "excerpt": "two programs competing to write the same DNS entry at the same time"
+  },
+  "09-1": {
+    "topic": "The CEO’s account",
+    "excerpt": "@Replit agent in development deleted data from the production database."
+  },
+  "09-2": {
+    "topic": "Replit’s changes",
+    "excerpt": "automatic separation between development and production databases"
+  },
+  "10-1": {
+    "topic": "xAI on Grok’s instructions",
+    "excerpt": "existing X user posts; including when such posts contained extremist views"
+  },
+  "11-1": {
+    "topic": "Cursor on pricing",
+    "excerpt": "Our communication was not clear enough and came as a surprise to many of you.",
+    "open_url": "https://techcrunch.com/2025/07/07/cursor-apologizes-for-unclear-pricing-changes-that-upset-users/",
+    "checked": "2026-12-30"
+  },
+  "12-1": {
+    "topic": "The GPT-4o rollback",
+    "excerpt": "we focused too much on short-term feedback"
+  },
+  "13-1": {
+    "topic": "Truell’s reply",
+    "excerpt": "Any AI responses used for email support are now clearly labeled as such.",
+    "open_url": "https://news.ycombinator.com/item?id=43683012",
+    "checked": "2026-12-30"
+  },
+  "13-2": {
+    "topic": "The supposed rule",
+    "excerpt": "AI support bot hallucinated a policy limitation that doesn't actually exist.",
+    "open_url": "https://www.theregister.com/2025/04/18/cursor_ai_support_bot_lies",
+    "checked": "2026-12-30"
+  },
+  "14-1": {
+    "topic": "The app rollout",
+    "excerpt": "We know that too many of you have experienced significant problems with our new app"
+  },
+  "15-1": {
+    "topic": "Channel File 291",
+    "excerpt": "Nothing is more important than regaining your trust and confidence."
+  },
+  "16-1": {
+    "topic": "Windows Recall",
+    "excerpt": "Microsoft is making the feature opt-in instead."
+  },
+  "17-1": {
+    "topic": "Adobe on customer content",
+    "excerpt": "We’ve never trained generative AI on customer content",
+    "open_url": "https://blog.adobe.com/en/publish/2024/06/10/updating-adobes-terms-of-use",
+    "checked": "2026-12-30"
+  },
+  "18-1": {
+    "topic": "The exit paperwork",
+    "excerpt": "Altman admitted that there was previously a provision concerning potential equity cancellation"
+  },
+  "19-1": {
+    "topic": "The privacy policy",
+    "excerpt": "We believe strongly that customer data belongs to the customer."
+  },
+  "19-2": {
+    "topic": "The opt-out",
+    "excerpt": "you have to email the company to opt out.",
+    "open_url": "https://techcrunch.com/2024/05/17/slack-under-attack-over-sneaky-ai-training-policy",
+    "checked": "2026-12-30"
+  },
+  "20-1": {
+    "topic": "Apple on the iPad ad",
+    "excerpt": "Creativity is in our DNA at Apple",
+    "open_url": "https://theguardian.com/technology/article/2024/may/09/apple-ipad-ad-prompts-online-backlash",
+    "checked": "2026-12-30"
+  },
+  "21-1": {
+    "topic": "The image generator",
+    "excerpt": "Some of the images generated are inaccurate or even offensive.",
+    "open_url": "https://blog.google/products-and-platforms/products/gemini/gemini-image-generation-issue/",
+    "checked": "2026-12-30"
+  },
+  "22-1": {
+    "topic": "The crash response",
+    "excerpt": "We are profoundly remorseful both for the injuries to the pedestrian, as well as for breaching the trust of our regulators"
+  },
+  "23-1": {
+    "topic": "The Runtime Fee",
+    "excerpt": "We should have spoken with more of you and we should have incorporated more of your feedback"
+  },
+  "24-1": {
+    "topic": "Huffman on API pricing",
+    "excerpt": "We’ll continue to be profit-driven until profits arrive",
+    "open_url": "https://www.engadget.com/reddit-ceo-steve-huffman-defends-api-changes-in-ama-202924631.html",
+    "checked": "2026-12-30"
+  },
+  "25-1": {
+    "topic": "The new D&D license",
+    "excerpt": "more open and transparent, with our entire community of creators.",
+    "open_url": "https://kotaku.com/d-d-ogl-dungeons-dragons-wizards-coast-wotc-apology-1850003674",
+    "checked": "2026-12-30"
+  },
+  "26-1": {
+    "topic": "The first post",
+    "excerpt": "I'm sorry. That's the biggest thing."
+  },
+  "26-2": {
+    "topic": "Withdrawals frozen",
+    "excerpt": "It has yet to restart withdrawals",
+    "open_url": "https://www.theguardian.com/technology/2022/nov/10/cryptocurrency-exchange-ftx-now-worthless-says-key-investor",
+    "checked": "2026-12-30"
+  },
+  "26-3": {
+    "topic": "The filing",
+    "excerpt": "Cryptocurrency exchange FTX files for bankruptcy protection in US",
+    "open_url": "https://www.theguardian.com/business/live/2022/nov/11/uk-economy-gdp-recession-trade-hunt-stock-markets-ftse-pound-business-live",
+    "checked": "2026-12-30"
+  },
+  "27-1": {
+    "topic": "The layoff call",
+    "excerpt": "I want to apologize for the way I handled the layoffs last week",
+    "open_url": "https://www.cbsnews.com/news/better-layoffs-ceo-vishal-garg-apology-fire-900-workers-zoom/",
+    "checked": "2026-12-30"
+  },
+  "28-1": {
+    "topic": "The initial response",
+    "excerpt": "quite frankly, tone deaf."
+  },
+  "29-1": {
+    "topic": "Amazon on bathroom breaks",
+    "excerpt": "This is a long-standing, industry-wide issue and is not specific to Amazon.",
+    "open_url": "https://abcnews.go.com/Business/amazon-apologies-incorrect-tweet-denied-workers-urinate-bottles/story?id=76855171",
+    "checked": "2026-12-30"
+  },
+  "30-1": {
+    "topic": "The console launch",
+    "excerpt": "Cyberpunk 2077 did not meet the quality standard we wanted to meet",
+    "open_url": "https://www.gamesindustry.biz/cd-projekt-apologizes-again-for-cyberpunk-2077-on-consoles",
+    "checked": "2026-12-30"
+  },
+  "31-1": {
+    "topic": "Privacy and security",
+    "excerpt": "Zoom will stop adding new features for the next 90 days"
+  },
+  "32-1": {
+    "topic": "The tournament ruling",
+    "excerpt": "We moved too quickly in our decision-making",
+    "open_url": "https://kotaku.com/we-moved-too-quickly-blizzard-president-apologizes-for-1839540746",
+    "checked": "2026-12-30"
+  },
+  "33-1": {
+    "topic": "Siri recordings",
+    "excerpt": "We hope that many people will choose to help Siri get better",
+    "open_url": "https://www.theguardian.com/technology/2019/aug/29/apple-apologises-listen-siri-recordings",
+    "checked": "2026-12-30"
+  },
+  "34-1": {
+    "topic": "The butterfly keyboard",
+    "excerpt": "The vast majority of Mac notebook customers are having a positive experience with the new keyboard."
+  },
+  "35-1": {
+    "topic": "Apple on FaceTime",
+    "excerpt": "We thank the Thompson family for reporting the bug."
+  },
+  "36-1": {
+    "topic": "Pichai to employees",
+    "excerpt": "we are not the company we aspire to be"
+  },
+  "37-1": {
+    "topic": "Riot on workplace culture",
+    "excerpt": "hasn’t always been—or wasn’t—the place we promised you",
+    "open_url": "https://kotaku.com/were-sorry-riot-pledges-sweeping-changes-to-address-ac-1828689111",
+    "checked": "2026-12-30"
+  },
+  "38-1": {
+    "topic": "The newspaper ad",
+    "excerpt": "We’re now taking steps to ensure this doesn’t happen again"
+  },
+  "39-1": {
+    "topic": "Apple on battery performance",
+    "excerpt": "There’s been a lot of misunderstanding about this issue",
+    "open_url": "https://www.theguardian.com/technology/2017/dec/29/apple-apologises-for-slowing-older-iphones-battery-performance",
+    "checked": "2026-12-30"
+  },
+  "40-1": {
+    "topic": "The breach",
+    "excerpt": "Firm paid hackers $100,000 to delete data and keep breach quiet",
+    "open_url": "https://www.theguardian.com/technology/2017/nov/21/uber-data-hack-cyber-attack",
+    "checked": "2026-12-30"
+  },
+  "41-1": {
+    "topic": "Mayer’s testimony",
+    "excerpt": "these thefts occurred during my tenure",
+    "open_url": "https://www.commerce.senate.gov/wp-content/uploads/meetings/A29EB61A-4372-41B5-897A-ED169BC331E5/11.08.2017%20-%20Yahoo%20Testimony.pdf",
+    "checked": "2026-12-30"
+  },
+  "42-1": {
+    "topic": "Smith’s testimony",
+    "excerpt": "Equifax was entrusted with Americans’ private data and we let them down.",
+    "open_url": "https://financialservices.house.gov/uploadedfiles/hhrg-115-ba00-wstate-rsmith-20171005.pdf",
+    "checked": "2026-12-30"
+  },
+  "43-1": {
+    "topic": "Kalanick after the video",
+    "excerpt": "This is the first time I’ve been willing to admit that I need leadership help and I intend to get it.",
+    "open_url": "https://www.theguardian.com/technology/2017/feb/28/uber-ceo-travis-kalanick-driver-argument-video-fare-prices",
+    "checked": "2026-12-30"
+  },
+  "44-1": {
+    "topic": "The second recall",
+    "excerpt": "the company’s rush to address recalled units ultimately may have introduced a similar manufacturing defect into the process",
+    "open_url": "https://techcrunch.com/2017/01/22/note-7-3",
+    "checked": "2026-12-30"
+  },
+  "45-1": {
+    "topic": "Microsoft on Tay",
+    "excerpt": "the unintended offensive and hurtful tweets from Tay, which do not represent who we are or what we stand for",
+    "open_url": "https://www.theguardian.com/technology/2016/mar/26/microsoft-deeply-sorry-for-offensive-tweets-by-ai-chatbot",
+    "checked": "2026-12-30"
+  },
+  "46-1": {
+    "topic": "Google on image labels",
+    "excerpt": "We are taking immediate action to prevent this type of result from appearing."
+  },
+  "47-1": {
+    "topic": "The Superfish letter",
+    "excerpt": "we made a decision to ship some of our consumer notebooks with Superfish."
+  },
+  "48-1": {
+    "topic": "The GTX 970 specs",
+    "excerpt": "what happened between Nvidia's engineering and marketing division was a failure to communicate."
+  },
+  "49-1": {
+    "topic": "Sandberg on the study",
+    "excerpt": "We never meant to upset you.",
+    "open_url": "https://www.theguardian.com/technology/2014/jul/02/facebook-apologises-psychological-experiments-on-users",
+    "checked": "2026-12-30"
+  },
+  "50-1": {
+    "topic": "The new terms",
+    "excerpt": "we've heard loud and clear that many users are confused and upset"
+  },
+  "51-1": {
+    "topic": "The alternatives",
+    "excerpt": "apps by MapQuest, Waze and Microsoft's Bing, or maps from Google and Nokia via web browsers.",
+    "open_url": "https://theguardian.com/technology/2012/sep/28/apple-maps-tim-cook-apology",
+    "checked": "2026-12-30"
+  },
+  "52-1": {
+    "topic": "The offer to subscribers",
+    "excerpt": "an extension of subscriptions for PlayStation Plus and Music Unlimited customers to make up for time lost.",
+    "open_url": "https://blog.playstation.com/2011/05/05/a-letter-from-howard-stringer/",
+    "checked": "2026-12-30"
+  },
+  "53-1": {
+    "topic": "Signal loss",
+    "excerpt": "Mr Jobs said reception problems were endemic throughout the smartphone industry."
+  },
+  "53-2": {
+    "topic": "The offer",
+    "excerpt": "we are deeply sorry, and we are going to give you a free case or a full refund."
+  },
+  "54-1": {
+    "topic": "The investigation",
+    "excerpt": "Google's collection of unsecured WiFi payload data by Street View vehicles in Australia"
+  },
+  "55-1": {
+    "topic": "Google on Buzz",
+    "excerpt": "We've heard your feedback loud and clear",
+    "open_url": "https://www.theguardian.com/media/pda/2010/feb/15/google-buzz-privacy-issues",
+    "checked": "2026-12-30"
+  },
+  "56-1": {
+    "topic": "The Kindle deletions",
+    "excerpt": "It is wholly self-inflicted and we deserve the criticism we've received.",
+    "open_url": "https://www.theguardian.com/technology/blog/2009/jul/24/amazon-drm",
+    "checked": "2026-12-30"
+  },
+  "57-1": {
+    "topic": "The Beacon launch",
+    "excerpt": "We’ve made a lot of mistakes building this feature, but we’ve made even more with how we’ve handled them."
+  },
+  "58-1": {
+    "topic": "Hurd’s testimony",
+    "excerpt": "To the best of my memory and knowledge I remember nothing about spyware"
+  },
+  "59-1": {
+    "topic": "The News Feed rollout",
+    "excerpt": "didn't build in the proper privacy controls right away",
+    "open_url": "https://www.theguardian.com/technology/2006/sep/08/news.newmedia1",
+    "checked": "2026-12-30"
+  },
+  "60-1": {
+    "topic": "The XCP recall",
+    "excerpt": "we are committed to making this situation right.",
+    "open_url": "https://bit-tech.net/news/sony_bmg_apologise/1/",
+    "checked": "2026-12-30"
+  }
+}
