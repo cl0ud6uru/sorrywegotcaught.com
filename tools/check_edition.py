@@ -20,17 +20,30 @@ assert page.select_one('#meta .incident').text=='“Humans are so stupid.”'
 assert [c['number'] for c in rows if 'missed-the-mark' in c['tags']]==[5,20,21]
 assert str(len(rows))+' files online' in page.footer.text
 cards = page.select('article')
-ids = [int(card['data-num']) for card in cards]
+assert [a.select_one('.meta span').text.split(' / ')[0] for a in cards] == [
+    f'{n:02d}' for n in range(1,len(rows)+1)
+], 'Archive numbers must run from 01 in date order'
+ids = [int(card['data-case-id']) for card in cards]
 assert [n for n in ids if n in {1, 2, 3, 4, 61}] == [1, 2, 3, 4, 61], 'December dates out of order'
 assert archive_order(rows[::-1]) == rows, 'order must not depend on insertion'
 for i, (row, card) in enumerate(zip(rows, cards)):
-    num=f"{row['number']:02}"; url=f'/case/{num}/'; assert card['data-num']==num and card.select_one('.open-file')['href']==url
+    num = f'{i+1:02d}'
+    url = f"/case/{row['number']:02d}/"
+    assert ids[i]==row['number'] and card['data-num']==num and card.select_one('.open-file')['href']==url
+    assert card.select_one('.open-file')['aria-label'] == f"Open file {num}, {row['company']}"
+    assert card.select_one('.receipt')['aria-label'] == f"Read receipts for {row['company']} file {num}"
     assert card.select_one('.incident a')['href']==url and card.select_one('.stamp')['data-phrase']==row['tags'][0]
     assert card['data-tags'].split()==row['tags'] and card.select_one('.receipt')['href']==url+'#receipts'
     p=BeautifulSoup((site/url.strip('/')/'index.html').read_text(),'html.parser')
     expected = [f'/case/{ids[j]:02}/' for j in (i-1, i+1) if 0 <= j < len(ids)]
     assert [a['href'] for a in p.select('.pages a[href^="/case/"]')] == expected, num
+    labels = ([f'← {i:02d}'] if i else []) + ([f'{i+2:02d} →'] if i+1<len(rows) else [])
+    assert [a.text for a in p.select('.pages a[href^="/case/"]')] == labels, num
+    assert p.select_one('.pages a[href^="/#"]')['href']=='/#'+card['id']
+    heading = f"{num} / {row['company']}"
+    assert p.title.text.startswith(heading+' — ') and p.select_one('meta[property="og:title"]')['content']==p.title.text
     for a in [card,p.article]:
+        assert a.select_one('.meta span').text == heading, num
         assert a.select_one('.date').text.lstrip('·').strip() == row['date'], num
         assert a.select_one('.response').text==row['response'] and a.select_one('.incident').text==row['incident'] and a.select_one('.stamp').text==row['stamp'].upper(),num
         assert len(a.select('dt'))==3 and a.select('dt')[0].text.startswith('Caught') and a.select('dt')[1].text.startswith('The apology')

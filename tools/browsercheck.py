@@ -39,7 +39,9 @@ with sync_playwright() as engine:
         page.goto(base)
         page.evaluate('document.fonts.ready')
         visible = page.locator('.clip:visible').evaluate_all('(els) => els.map(e => Number(e.dataset.num))')
-        assert visible == [r['number'] for r in rows]
+        assert visible == list(range(1, len(rows)+1))
+        labels = page.locator('.clip:visible .meta span:first-child').all_text_contents()
+        assert labels == [f"{i:02d} / {r['company']}" for i, r in enumerate(rows, 1)]
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         if scripts:
             page.locator('#q').fill('umber finch')
@@ -49,7 +51,7 @@ with sync_playwright() as engine:
             page.locator('.square[data-phrase="missed-the-mark"]').click()
             page.reload()
             actual = page.locator('.clip:visible').evaluate_all('(els) => els.map(e => Number(e.dataset.num))')
-            assert actual == [r['number'] for r in rows if 'missed-the-mark' in r['tags']]
+            assert actual == [i for i,r in enumerate(rows, 1) if 'missed-the-mark' in r['tags']]
             page.locator('#reset').click()
         page.locator('#meta .receipt').click()
         page.wait_for_url(base + 'case/01/#receipts')

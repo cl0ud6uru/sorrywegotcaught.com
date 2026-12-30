@@ -21,7 +21,7 @@ Open **[localhost:8000](http://127.0.0.1:8000/)**. Stop with `Ctrl+C`. The gener
 
 ## How the archive works
 
-- [Cases](site-src/cases.json) have permanent numbers. A new entry gets a new number; old links never change. The archive and page arrows follow dates, newest first. Ties use the lower file number first; month-only entries follow exact dates in that month. The counter measures calendar days in New York since the newest dated apology. A reversal without an explicit apology is marked as a backtrack and doesn't reset it.
+- [Cases](site-src/cases.json) use `number` as a permanent ID for links and anchors. Give each new entry a fresh ID. The archive, case pages and arrows show positions starting at 01, newest first. Adding a case updates those positions without moving any links. Filtering keeps the full archive’s numbering. Ties use the lower permanent ID first; month-only entries follow exact dates in that month. The counter measures calendar days in New York since the newest dated apology. A reversal without an explicit apology is marked as a backtrack and doesn't reset it.
 - [Receipts](site-src/receipts.json) pair short, attributed excerpts with their cases. Credit-only sources have no outbound URL. Only add `open_url` and a `checked` date after reading the passage signed out on mobile. Don't include full articles, private correspondence or login links.
 - The [generator](tools/build.py) writes an index, individual case pages, a sitemap and fingerprinted assets. The archive and receipts work without JavaScript. Search and Apology Bingo run in the browser. Search terms stay out of the URL; bingo filters are shareable.
 
@@ -42,7 +42,7 @@ python tools/browsercheck.py release-local
 
 ## Suggest a correction or a case
 
-[Open an issue](https://github.com/cl0ud6uru/sorrywegotcaught.com/issues/new) with the case number if available, the public source, the date and the exact wording to check. Distinguish a direct quote from a summary. Stamps group recurring responses; they aren't necessarily verbatim quotes. Please leave out private or identifying information about readers.
+[Open an issue](https://github.com/cl0ud6uru/sorrywegotcaught.com/issues/new) with the case link if available, the public source, the date and the exact wording to check. Distinguish a direct quote from a summary. Stamps group recurring responses; they aren't necessarily verbatim quotes. Please leave out private or identifying information about readers.
 
 ## Credits
 

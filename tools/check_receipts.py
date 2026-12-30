@@ -13,7 +13,7 @@ clips=json.loads((root/'site-src/receipts.json').read_text())
 seen=set(); external=set(); local_only=0
 for c in rows:
     n=f"{c['number']:02d}"
-    action=front.select_one(f'[data-num="{n}"] .receipt')
+    action=front.select_one(f'[data-case-id="{n}"] .receipt')
     assert action['href']==f'/case/{n}/#receipts' and not action.has_attr('target'),n
     html=(site/'case'/n/'index.html').read_text()
     p=BeautifulSoup(html,'html.parser'); assert p.select_one('#receipts h2') and p.select_one('#receipts .sources'),n

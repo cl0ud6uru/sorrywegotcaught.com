@@ -14,6 +14,9 @@ OUT.mkdir(exist_ok=False)
 obj = json.loads((SRC/'cases.json').read_text())
 cases, families = archive_order(obj['cases']), obj['bingo']
 count = len(cases)
+# Display numbers follow the full edition. Only permanent IDs go in links and anchors.
+for position, case in enumerate(cases, 1):
+    case['display'] = f'{position:02d}'
 excerpts = json.loads((SRC/'receipts.json').read_text())
 blocked = {'mercurynews.com','nytimes.com','fortune.com','cnn.com','x.com','twitter.com','thehindu.com','wired.com','bbc.com','web.archive.org'}
 if sum(len(c['sources']) for c in cases) != len(excerpts) or set(excerpts)!={str(s['id']) for c in cases for s in c['sources']}:
@@ -104,7 +107,7 @@ def receipts(c):
             '<ol class="sources">'+''.join(items)+'</ol></section>')
 
 def clip(c,detail=False):
-    num=f'{c["number"]:02d}'; name=esc(c['company']); who=''
+    num=c['display']; name=esc(c['company']); who=''
     if c['person']!=c['company']:who=' <span class="who">· '+esc(c['person'])+'</span>'
     extra=(' <span class="qual">Backtrack</span>' if 'backtrack' in c['tags'] else ' <span class="qual">Limited</span>' if c.get('limited') else '')
     label='The apology'
@@ -114,7 +117,7 @@ def clip(c,detail=False):
     if not detail:main=f'<a href="{path(c)}">{main}</a>'
     primary=c['tags'][0];turn='The deflection' if primary!='own-it' else 'The deflection <span class="absent">None offered</span>'
     stamp=f'<a class="stamp" href="{phrase(primary)}" data-phrase="{primary}" title="Apology Bingo: {esc(families[primary])}">{esc(c["stamp"].upper())}</a>'
-    attrs='' if detail else f' data-num="{num}" data-tags="{esc(" ".join(c["tags"]))}" data-note="{esc(c["note"])}"'
+    attrs='' if detail else f' data-num="{num}" data-case-id="{c["number"]:02d}" data-tags="{esc(" ".join(c["tags"]))}" data-note="{esc(c["note"])}"'
     ident='file' if detail else anchor(c)
     top=f'<div class="meta"><span>{num} / {name}</span> <span class="date">· &nbsp;{esc(c["date"])}</span>{extra}</div>'
     actions=''
@@ -139,7 +142,7 @@ front+='''<main><h1 class="banner">SORRY WE<br><em>GOT CAUGHT.</em></h1>
 front+='<section class="clips" aria-label="Case files">'+'\n'.join(clip(c) for c in cases)+'</section><p id="empty" hidden>No matching files. Try a company, a year or a shorter phrase.</p></main>'+footer()
 emit('index.html',front)
 for i,c in enumerate(cases):
-    num=f'{c["number"]:02d}'
+    num=c['display']
     page=header(f'{num} / {c["company"]} — Sorry We Got Caught.',c['incident']+' '+c['response'],path(c))
     page+=f'<main><a href="/" class="mini">SORRY WE <em>GOT CAUGHT.</em></a>{clip(c,True)}'
     page+=f'<section class="evidence"><h2>The fine print</h2><p>{esc(c["note"])}</p>'
@@ -155,9 +158,9 @@ for i,c in enumerate(cases):
     page+=receipts(c)
     page+='<h2>Apology Bingo</h2><nav class="related" aria-label="Related files by phrase">'+''.join(f'<a href="{phrase(k)}">{esc(families[k])}</a>' for k in c['tags'])+'</nav></section>'
     page+='<nav class="pages" aria-label="Case navigation">'
-    if i>0:page+=f'<a href="{path(cases[i-1])}">← {cases[i-1]["number"]:02}</a>'
+    if i>0:page+=f'<a href="{path(cases[i-1])}">← {cases[i-1]["display"]}</a>'
     page+=f'<a href="/#{anchor(c)}">Back to archive</a>'
-    if i+1<count:page+=f'<a href="{path(cases[i+1])}">{cases[i+1]["number"]:02} →</a>'
+    if i+1<count:page+=f'<a href="{path(cases[i+1])}">{cases[i+1]["display"]} →</a>'
     page+='</nav></main>'+footer();emit(path(c).strip('/')+'/index.html',page)
 emit('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{HOST}{u}</loc></url>\n' for u in ['/']+[path(c) for c in cases])+'</urlset>\n')
 emit('robots.txt',f'User-agent: *\nAllow: /\nSitemap: {HOST}/sitemap.xml\n')
