@@ -5,12 +5,13 @@ import sys
 from urllib.parse import urlsplit
 
 from playwright.sync_api import sync_playwright
+from dates import archive_order
 
 if not __debug__:
     raise SystemExit('Run checks without Python optimization')
 root = Path(__file__).resolve().parents[1]
 site = (root / sys.argv[1]).resolve(strict=True)
-rows = json.loads((root / 'site-src/cases.json').read_text())['cases']
+rows = archive_order(json.loads((root / 'site-src/cases.json').read_text())['cases'])
 base = 'https://archive.test/'
 
 
@@ -37,7 +38,8 @@ with sync_playwright() as engine:
         page.on('requestfailed', lambda req: errors.append(req.url))
         page.goto(base)
         page.evaluate('document.fonts.ready')
-        assert page.locator('.clip:visible').count() == len(rows)
+        visible = page.locator('.clip:visible').evaluate_all('(els) => els.map(e => Number(e.dataset.num))')
+        assert visible == [r['number'] for r in rows]
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         if scripts:
             page.locator('#q').fill('umber finch')

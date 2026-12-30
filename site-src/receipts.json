@@ -76,7 +76,7 @@
     "excerpt": "Outside developers found the check first. It is called Umber Finch."
   },
   "03-1": {
-    "topic": "Google on referrals",
+    "topic": "Dec. 21 · Google’s statement to TechCrunch",
     "excerpt": "Search drives significant traffic to millions of websites",
     "open_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
     "checked": "2026-12-30"
@@ -84,6 +84,12 @@
   "04-1": {
     "topic": "GitHub Sponsors",
     "excerpt": "The money simply landed in the wrong column, and the maintainer never saw it."
+  },
+  "04-2": {
+    "topic": "Dec. 10 · GitHub’s apology",
+    "excerpt": "We’re deeply sorry to the maintainers and sponsors this affected, and to anyone worried about their payments.",
+    "open_url": "https://news.ycombinator.com/item?id=50842350",
+    "checked": "2026-12-30"
   },
   "05-1": {
     "topic": "Meta on Muse Image",

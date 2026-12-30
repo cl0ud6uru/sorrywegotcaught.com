@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from html import escape as esc
 import hashlib, json, re, sys
-from dates import newest, elapsed
+from dates import archive_order, newest, elapsed
 ROOT = Path(__file__).resolve().parents[1]
 SRC, ASSETS = ROOT/'site-src', ROOT/'assets'
 HOST = 'https://sorrywegotcaught.com'
@@ -11,7 +11,7 @@ if len(sys.argv)!=2 or not re.fullmatch(r'release-[a-z0-9-]+',sys.argv[1]):raise
 OUT = ROOT/sys.argv[1]
 OUT.mkdir(exist_ok=False)
 obj = json.loads((SRC/'cases.json').read_text())
-cases, families = obj['cases'], obj['bingo']
+cases, families = archive_order(obj['cases']), obj['bingo']
 count = len(cases)
 excerpts = json.loads((SRC/'receipts.json').read_text())
 blocked = {'mercurynews.com','nytimes.com','fortune.com','cnn.com','x.com','twitter.com','thehindu.com','wired.com','bbc.com','web.archive.org'}

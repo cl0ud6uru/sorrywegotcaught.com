@@ -3,11 +3,11 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 import json,sys,re
-from dates import newest
+from dates import archive_order, newest
 if not __debug__:raise SystemExit('Run checks without Python optimization')
 root=Path(__file__).resolve().parents[1]
 site=root/sys.argv[1]
-raw=(root/'site-src/cases.json').read_text(); obj=json.loads(raw); rows=obj['cases']
+raw=(root/'site-src/cases.json').read_text(); obj=json.loads(raw); rows=archive_order(obj['cases'])
 receipts=json.loads((root/'site-src/receipts.json').read_text())
 assert 'share=' not in raw
 html=(site/'index.html').read_text()
@@ -19,12 +19,19 @@ assert page.select_one('#anthropic dt').get_text().upper()=='CAUGHT · ADDY OSMA
 assert page.select_one('#meta .incident').text=='“Humans are so stupid.”'
 assert [c['number'] for c in rows if 'missed-the-mark' in c['tags']]==[5,20,21]
 assert str(len(rows))+' files online' in page.footer.text
-for row,card in zip(rows,page.select('article')):
+cards = page.select('article')
+ids = [int(card['data-num']) for card in cards]
+assert [n for n in ids if n in {1, 2, 3, 4, 61}] == [1, 2, 3, 4, 61], 'December dates out of order'
+assert archive_order(rows[::-1]) == rows, 'order must not depend on insertion'
+for i, (row, card) in enumerate(zip(rows, cards)):
     num=f"{row['number']:02}"; url=f'/case/{num}/'; assert card['data-num']==num and card.select_one('.open-file')['href']==url
     assert card.select_one('.incident a')['href']==url and card.select_one('.stamp')['data-phrase']==row['tags'][0]
     assert card['data-tags'].split()==row['tags'] and card.select_one('.receipt')['href']==url+'#receipts'
     p=BeautifulSoup((site/url.strip('/')/'index.html').read_text(),'html.parser')
+    expected = [f'/case/{ids[j]:02}/' for j in (i-1, i+1) if 0 <= j < len(ids)]
+    assert [a['href'] for a in p.select('.pages a[href^="/case/"]')] == expected, num
     for a in [card,p.article]:
+        assert a.select_one('.date').text.lstrip('·').strip() == row['date'], num
         assert a.select_one('.response').text==row['response'] and a.select_one('.incident').text==row['incident'] and a.select_one('.stamp').text==row['stamp'].upper(),num
         assert len(a.select('dt'))==3 and a.select('dt')[0].text.startswith('Caught') and a.select('dt')[1].text.startswith('The apology')
     assert p.select_one('.evidence p').text==row['note'] and [a['href'] for a in p.select('.sources a')]==[receipts[s['id']]['open_url'] for s in row['sources'] if receipts[str(s['id'])].get('open_url')]
