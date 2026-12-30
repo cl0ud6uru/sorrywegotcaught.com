@@ -1,4 +1,5 @@
 """Static edition. Only explicit public files ever enter the release tree."""
+from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 from html import escape as esc
@@ -32,7 +33,6 @@ for c in cases:
         if set(ref) != {'id','label'} or not ref['label'].strip():
             raise ValueError('Source references include only the clipping ID and credit')
     if 'apologyDate' in c:
-        from datetime import date
         c['date']=date.fromisoformat(c['apologyDate']).strftime('%d %b %Y').lstrip('0')
 
 def emit(name,data):
@@ -94,7 +94,6 @@ def receipts(c):
                 parts.password is not None or parts.port not in (None,443) or any(ord(ch)<33 or ch.isspace() or ch==chr(92) for ch in u) or
                 any(parts.hostname==d or parts.hostname.endswith('.'+d) for d in blocked) or 'share=' in u):
                 raise ValueError(f'Unapproved receipt link: {s["id"]}')
-            from datetime import date
             reviewed=date.fromisoformat(rec['checked'])
             label='Open PDF' if parts.path.lower().endswith('.pdf') else 'Read original'
             more=(f'<a class="original" href="{esc(u)}" target="_blank" rel="noopener noreferrer" '
@@ -110,6 +109,7 @@ def clip(c,detail=False):
     extra=(' <span class="qual">Backtrack</span>' if 'backtrack' in c['tags'] else ' <span class="qual">Limited</span>' if c.get('limited') else '')
     label='The apology'
     if 'backtrack' in c['tags']:label='The apology <span class="absent">/ No explicit apology</span>'
+    context = f'<span class="subject">{esc(c["context"])}</span>' if c.get('context') else ''
     main=esc(c['incident']); hd='h1' if detail else 'h2'
     if not detail:main=f'<a href="{path(c)}">{main}</a>'
     primary=c['tags'][0];turn='The deflection' if primary!='own-it' else 'The deflection <span class="absent">None offered</span>'
@@ -121,7 +121,7 @@ def clip(c,detail=False):
     if not detail:
         actions=f'<div class="actions"><a class="open-file" aria-label="Open file {num}, {name}" href="{path(c)}">Open file →</a><a class="receipt" href="{path(c)}#receipts" aria-label="Read receipts for {name} file {num}">Receipts <span aria-hidden="true">↓</span></a></div>'
     return f'''<article class="clip" id="{ident}"{attrs}>{top}
-<dl><dt>Caught{who}</dt><dd><{hd} class="incident">{main}</{hd}></dd>
+<dl><dt>Caught{who}</dt><dd><{hd} class="incident">{main}</{hd}>{context}</dd>
 <dt>{label}</dt><dd class="response">{esc(c['response'])}</dd>
 <dt>{turn}</dt><dd class="imprint">{stamp}</dd></dl>{actions}</article>'''
 
@@ -144,6 +144,14 @@ for i,c in enumerate(cases):
     page+=f'<main><a href="/" class="mini">SORRY WE <em>GOT CAUGHT.</em></a>{clip(c,True)}'
     page+=f'<section class="evidence"><h2>The fine print</h2><p>{esc(c["note"])}</p>'
     if 'receipt' in c:page+=f'<blockquote>{esc(c["receipt"])}</blockquote>'
+    if c.get('timeline'):
+        page+='<section id="timeline" aria-labelledby="timeline-title"><h2 id="timeline-title">Apology timeline</h2><dl>'
+        for event in c['timeline']:
+            day = date.fromisoformat(event['date'])
+            label = f'{day:%b} {day.day}, {day.year}'
+            page+=(f'<dt><time datetime="{day.isoformat()}">{label}</time> · {esc(event["label"])}</dt>'
+                   f'<dd><p>{esc(event["text"])}</p></dd>')
+        page+='</dl></section>'
     page+=receipts(c)
     page+='<h2>Apology Bingo</h2><nav class="related" aria-label="Related files by phrase">'+''.join(f'<a href="{phrase(k)}">{esc(families[k])}</a>' for k in c['tags'])+'</nav></section>'
     page+='<nav class="pages" aria-label="Case navigation">'

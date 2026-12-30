@@ -1,7 +1,7 @@
 {
   "61-1": {
     "topic": "Nov. 8 · First apology to staff",
-    "excerpt": "I owe my family and all of you an apology.",
+    "excerpt": "I am deeply sorry.",
     "open_url": "https://nvidianews.nvidia.com/news/a-message-to-our-company",
     "checked": "2026-12-30"
   },
@@ -36,8 +36,8 @@
     "checked": "2026-12-30"
   },
   "61-7": {
-    "topic": "Dec. 10 · On chip diversion, in the same statement",
-    "excerpt": "Recent reporting appears to confirm that, regrettably, NVIDIA chips have been diverted to China.",
+    "topic": "Dec. 10 · House Intelligence Committee statement",
+    "excerpt": "I should have been more careful. I’m sorry.",
     "open_url": "https://www.courthousenews.com/wp-content/uploads/2026/12/jensen-huang-house-intel-cmte-opening-statement.pdf",
     "checked": "2026-12-30"
   },
@@ -405,6 +405,16 @@
     "topic": "The XCP recall",
     "excerpt": "we are committed to making this situation right.",
     "open_url": "https://bit-tech.net/news/sony_bmg_apologise/1/",
+    "checked": "2026-12-30"
+  },
+  "61-9": {
+    "topic": "Dec. 10 · Headline only",
+    "excerpt": "Nvidia CEO Jensen Huang apologizes for poor judgment about security"
+  },
+  "61-10": {
+    "topic": "Nov. 12–23 · Resignation and return",
+    "excerpt": "He was reinstated by Nvidia's board just 11 days later",
+    "open_url": "https://www.businessinsider.com/jensen-huang-congress-testimony-alice-huang-chinese-spy-nvidia-chips-2026-12",
     "checked": "2026-12-30"
   }
 }

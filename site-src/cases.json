@@ -19,21 +19,24 @@
       "company": "Nvidia",
       "person": "Jensen Huang",
       "date": "10 Dec 2026",
-      "incident": "Used his own devices in China. Said he hadn’t secured them properly.",
+      "incident": "Had an affair with a woman U.S. officials believe is a Chinese spy. Nvidia's top chips ended up in China.",
       "response": "“I should have been more careful. I’m sorry.”",
       "stamp": "Didn’t think she was a spy",
-      "receipt": "“I did not believe she was a Chinese intelligence asset or a spy.” — Jensen Huang, House interview, Dec. 1",
       "tags": [
         "should-have",
         "deeply-sorry",
         "on-me"
       ],
-      "note": "Huang apologized to the House Intelligence Committee for his handling of his devices and his relationship with a businesswoman U.S. officials suspected of spying for Beijing. China denied the allegation. Huang said he’d seen no evidence his devices were compromised. Separately, he’d called Nvidia’s server racks too big to smuggle. Bloomberg reported a GB300 rack in Shanghai. The reporting didn’t establish how it got there or tie its arrival to the relationship.",
+      "note": "On Dec. 10, Huang apologized to the House Intelligence Committee for his handling of his devices during visits to China and for the affair. He said he’d seen no evidence his devices were compromised. China denied the spying allegation. Bloomberg reported that a Shanghai data center had one of Nvidia’s most powerful server racks, the GB300 NVL72.",
       "apologyDate": "2026-12-10",
       "sources": [
         {
           "id": "61-1",
           "label": "Nvidia · Staff memo"
+        },
+        {
+          "id": "61-10",
+          "label": "Business Insider · Geoff Weiss"
         },
         {
           "id": "61-2",
@@ -60,8 +63,35 @@
           "label": "Jensen Huang · Written statement, p. 1"
         },
         {
+          "id": "61-9",
+          "label": "Los Angeles Times"
+        },
+        {
           "id": "61-8",
           "label": "NBC News"
+        }
+      ],
+      "context": "The reporting did not establish a link between the affair and the chip shipments.",
+      "timeline": [
+        {
+          "date": "2026-11-08",
+          "label": "Staff memo",
+          "text": "“I am deeply sorry.”"
+        },
+        {
+          "date": "2026-11-12",
+          "label": "Resignation",
+          "text": "Huang resigned as CEO. Nvidia’s board reinstated him 11 days later, on Nov. 23."
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Statement to Congress",
+          "text": "“I take full responsibility... I am deeply sorry.” He also said he “did not believe she was a Chinese intelligence asset.”"
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Year-end memo",
+          "text": "“I let you down.”"
         }
       ]
     },

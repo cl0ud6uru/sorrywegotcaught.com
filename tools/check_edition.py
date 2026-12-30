@@ -34,6 +34,10 @@ for i, (row, card) in enumerate(zip(rows, cards)):
         assert a.select_one('.date').text.lstrip('·').strip() == row['date'], num
         assert a.select_one('.response').text==row['response'] and a.select_one('.incident').text==row['incident'] and a.select_one('.stamp').text==row['stamp'].upper(),num
         assert len(a.select('dt'))==3 and a.select('dt')[0].text.startswith('Caught') and a.select('dt')[1].text.startswith('The apology')
+    events = row.get('timeline', [])
+    assert bool(p.select_one('#timeline')) == bool(events) and not card.select_one('#timeline'), num
+    assert [t['datetime'] for t in p.select('#timeline time')] == sorted(e['date'] for e in events), num
+    assert [d.text for d in p.select('#timeline dd')] == [e['text'] for e in events], num
     assert p.select_one('.evidence p').text==row['note'] and [a['href'] for a in p.select('.sources a')]==[receipts[s['id']]['open_url'] for s in row['sources'] if receipts[str(s['id'])].get('open_url')]
     assert p.select_one('link[rel=canonical]')['href']=='https://sorrywegotcaught.com'+url
 for entry in site.rglob('*.html'):
