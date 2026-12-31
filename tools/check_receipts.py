@@ -31,6 +31,16 @@ for c in rows:
             local_only+=1
     outbound=[a['href'] for a in p.select('a[href]') if urlsplit(a['href']).netloc]
     assert outbound==[clips[s['id']]['open_url'] for s in c['sources'] if clips[str(s['id'])].get('open_url')],n
-    assert not any(x in html.lower() for x in ['mercurynews.com/','//x.com/','fortune.com/','nytimes.com/','?share=']),n
+    expected_posts = [
+        'https://x.com/thsottiaux/status/2138705110570336332',
+        'https://x.com/thsottiaux/status/2138488687654748540',
+    ] if n == '62' else []
+    assert [u for u in outbound if urlsplit(u).hostname == 'x.com'] == expected_posts, n
+    if expected_posts:
+        assert [item.select_one('a.original')['href'] for item in items[:2]] == expected_posts
+    checked_html = html
+    for post in expected_posts:
+        checked_html = checked_html.replace(post, '', 1)
+    assert not any(x in checked_html.lower() for x in ['mercurynews.com/','//x.com/','fortune.com/','nytimes.com/','?share=']),n
 assert seen==set(clips)
 print(f'PASS: {len(rows)} local receipt targets; {len(seen)} credited excerpts, {len(external)} optional originals; {local_only} citations kept on-site only.')

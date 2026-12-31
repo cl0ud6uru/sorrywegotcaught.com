@@ -85,6 +85,12 @@ def footer():
 <p>The counter measures calendar days in New York since the latest dated apology in this archive, not every apology on the internet. Last logged: <time datetime="{last.isoformat()}">{last.strftime('%B %d, %Y')}</time>. Some older files only have a month. Every receipt includes a short excerpt here. We credit the source even when it requires a subscription or login. We only link out when we could read the relevant passage signed out. Access elsewhere can change.</p>
 </div></details></footer></body></html>'''
 
+# Only the two individually reviewed posts may bypass the X domain block.
+reviewed_posts = {
+    (62, '62-1'): 'https://x.com/thsottiaux/status/2138705110570336332',
+    (62, '62-2'): 'https://x.com/thsottiaux/status/2138488687654748540',
+}
+
 def receipts(c):
     items=[]
     for s in c['sources']:
@@ -95,7 +101,8 @@ def receipts(c):
             u=rec['open_url']; parts=urlsplit(u)
             if (parts.scheme!='https' or not parts.hostname or parts.username is not None or
                 parts.password is not None or parts.port not in (None,443) or any(ord(ch)<33 or ch.isspace() or ch==chr(92) for ch in u) or
-                any(parts.hostname==d or parts.hostname.endswith('.'+d) for d in blocked) or 'share=' in u):
+                (any(parts.hostname==d or parts.hostname.endswith('.'+d) for d in blocked) and
+                 reviewed_posts.get((c['number'], s['id'])) != u) or 'share=' in u):
                 raise ValueError(f'Unapproved receipt link: {s["id"]}')
             reviewed=date.fromisoformat(rec['checked'])
             label='Open PDF' if parts.path.lower().endswith('.pdf') else 'Read original'
