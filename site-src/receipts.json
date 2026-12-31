@@ -11,6 +11,12 @@
     "open_url": "https://x.com/thsottiaux/status/2138488687654748540",
     "checked": "2026-12-31"
   },
+  "62-5": {
+    "topic": "What happens to earlier uploads",
+    "excerpt": "All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.",
+    "open_url": "https://x.com/thsottiaux/status/2138708920264990785",
+    "checked": "2026-12-31"
+  },
   "62-3": {
     "topic": "Files the task never touched",
     "excerpt": "Codex sent raw diff content from files that were already modified or untracked before the task.",

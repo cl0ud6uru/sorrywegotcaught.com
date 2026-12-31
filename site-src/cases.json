@@ -38,7 +38,12 @@
         {
           "date": "2026-12-31",
           "label": "18:33 UTC · The response",
-          "text": "Sottiaux opened by saying OpenAI respected the training opt-out. The switch that failed was analytics. He said the bug shipped in June and OpenAI had disabled the feature and started discarding those events. No “sorry” this time. He didn’t say whether OpenAI had deleted earlier uploads."
+          "text": "Sottiaux opened by saying OpenAI respected the training opt-out. The switch that failed was analytics. He said the bug shipped in June and OpenAI had disabled the feature and started discarding those events. No “sorry” this time."
+        },
+        {
+          "date": "2026-12-31",
+          "label": "18:48 UTC · The follow-up",
+          "text": "Sottiaux said OpenAI would finish deleting all unintentionally received data by the end of the day. It wouldn’t keep any information about that data, he said, so it couldn’t tell affected users what it had collected."
         }
       ],
       "sources": [
@@ -48,6 +53,10 @@
         },
         {
           "id": "62-2",
+          "label": "Tibo Sottiaux · X"
+        },
+        {
+          "id": "62-5",
           "label": "Tibo Sottiaux · X"
         },
         {

@@ -34,10 +34,11 @@ for c in rows:
     expected_posts = [
         'https://x.com/thsottiaux/status/2138705110570336332',
         'https://x.com/thsottiaux/status/2138488687654748540',
+        'https://x.com/thsottiaux/status/2138708920264990785',
     ] if n == '62' else []
     assert [u for u in outbound if urlsplit(u).hostname == 'x.com'] == expected_posts, n
     if expected_posts:
-        assert [item.select_one('a.original')['href'] for item in items[:2]] == expected_posts
+        assert [item.select_one('a.original')['href'] for item in items[:len(expected_posts)]] == expected_posts
     checked_html = html
     for post in expected_posts:
         checked_html = checked_html.replace(post, '', 1)
