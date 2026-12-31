@@ -1,4 +1,24 @@
 {
+  "62-1": {
+    "topic": "What happened to the uploads",
+    "excerpt": "The data reaches the servers, after which it goes unused."
+  },
+  "62-2": {
+    "topic": "14 hours earlier · The parody",
+    "excerpt": "I want to say that we’re sorry."
+  },
+  "62-3": {
+    "topic": "Files the task never touched",
+    "excerpt": "Codex sent raw diff content from files that were already modified or untracked before the task.",
+    "open_url": "https://github.com/openai/codex/issues/71902",
+    "checked": "2026-12-31"
+  },
+  "62-4": {
+    "topic": "One word in a Git repository",
+    "excerpt": "You do not ask the assistant to read any file, and it edits zero lines of code.",
+    "open_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "checked": "2026-12-31"
+  },
   "61-1": {
     "topic": "Nov. 8 · First apology to staff",
     "excerpt": "I am deeply sorry.",

@@ -15,6 +15,52 @@
   },
   "cases": [
     {
+      "number": 62,
+      "company": "OpenAI (Codex)",
+      "person": "Tibo Sottiaux (@thsottiaux)",
+      "date": "31 Dec 2026",
+      "incident": "Codex uploaded local code even with analytics and training off.",
+      "response": "“Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.”",
+      "stamp": "It goes unused",
+      "tags": [
+        "technical",
+        "narrow"
+      ],
+      "note": "In Mooth’s test, typing “hi” in a Git repository was enough. With both analytics and training off, the ChatGPT/Codex desktop app sent OpenAI’s analytics endpoint up to 1 MiB per turn of uncommitted changes and untracked files that Git didn’t ignore. Fake keys in .env.local went out verbatim. A November audit had flagged the event. On Dec. 31, GitHub issue #71902 and Mooth’s teardown showed what it sent.",
+      "receipt": "“The data reaches the servers, after which it goes unused.”",
+      "apologyDate": "2026-12-31",
+      "timeline": [
+        {
+          "date": "2026-12-31",
+          "label": "04:13 UTC · The parody",
+          "text": "Sottiaux opened a joke about shipping too much with the same line Addy Osmani used for Anthropic’s apology: “I want to say that we’re sorry.”"
+        },
+        {
+          "date": "2026-12-31",
+          "label": "18:33 UTC · The response",
+          "text": "Sottiaux opened by saying OpenAI respected the training opt-out. The switch that failed was analytics. He said the bug shipped in June and OpenAI had disabled the feature and started discarding those events. No “sorry” this time. He didn’t say whether OpenAI had deleted earlier uploads."
+        }
+      ],
+      "sources": [
+        {
+          "id": "62-1",
+          "label": "Tibo Sottiaux · X"
+        },
+        {
+          "id": "62-2",
+          "label": "Tibo Sottiaux · X"
+        },
+        {
+          "id": "62-3",
+          "label": "jimmykane · GitHub #71902"
+        },
+        {
+          "id": "62-4",
+          "label": "Clark Holton · Mooth"
+        }
+      ]
+    },
+    {
       "number": 61,
       "company": "Nvidia",
       "person": "Jensen Huang",
