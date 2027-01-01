@@ -12,8 +12,16 @@
     "checked": "2027-01-01"
   },
   "64-3": {
-    "topic": "Headline only",
-    "excerpt": "Anthropic to audit data practices, vendor ties after privacy incidents"
+    "topic": "Original report · Headline",
+    "excerpt": "Anthropic to audit data practices, vendor ties after privacy incidents",
+    "open_url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
+    "checked": "2027-01-01"
+  },
+  "64-5": {
+    "topic": "Same report · Backup link",
+    "excerpt": "the Claude maker said it had inadvertently shared chat, project and artifact titles from its Claude AI service with Sift",
+    "open_url": "https://www.cp24.com/news/world/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/",
+    "checked": "2027-01-01"
   },
   "64-4": {
     "topic": "The private chat title",

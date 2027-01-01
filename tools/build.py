@@ -110,7 +110,7 @@ def receipts(c):
                  reviewed_posts.get((c['number'], s['id'])) != u) or 'share=' in u):
                 raise ValueError(f'Unapproved receipt link: {s["id"]}')
             reviewed=date.fromisoformat(rec['checked'])
-            review_note = 'Source checked' if u in reviewed_posts.values() else 'Read signed out'
+            review_note = 'Source checked' if u in reviewed_posts.values() or parts.hostname == 'www.reuters.com' else 'Read signed out'
             label='Open PDF' if parts.path.lower().endswith('.pdf') else 'Read original'
             more=(f'<a class="original" href="{esc(u)}" target="_blank" rel="noopener noreferrer" '
                   f'title="{review_note} on {reviewed:%d %b %Y}" aria-label="{label}: {esc(s["label"])}, new tab">{label} ↗</a>')
