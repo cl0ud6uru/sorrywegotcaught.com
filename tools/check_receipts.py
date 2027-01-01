@@ -48,6 +48,11 @@ for c in rows:
             'https://x.com/GennaBain/status/2138012553863446999',
             'https://x.com/TwitchSupport/status/2138333354718314942',
         ]
+    if n == '66':
+        expected_posts = [
+            'https://x.com/dhh/status/2139015616312861131',
+            'https://x.com/dhh/status/2139017003025432986',
+        ]
     assert [u for u in outbound if urlsplit(u).hostname == 'x.com'] == expected_posts, n
     if n == '62':
         assert [item.select_one('a.original')['href'] for item in items[:len(expected_posts)]] == expected_posts

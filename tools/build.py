@@ -87,6 +87,8 @@ def footer():
 
 # Only individually reviewed posts may bypass the X domain block.
 reviewed_posts = {
+    (66, '66-6'): 'https://x.com/dhh/status/2139015616312861131',
+    (66, '66-7'): 'https://x.com/dhh/status/2139017003025432986',
     (64, '64-1'): 'https://x.com/AnthropicAI/status/2138823724597948788',
     (65, '65-3'): 'https://x.com/GennaBain/status/2138012553863446999',
     (65, '65-4'): 'https://x.com/TwitchSupport/status/2138333354718314942',
