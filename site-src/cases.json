@@ -74,13 +74,13 @@
       "company": "Zoho",
       "person": "Zoho",
       "date": "30 Dec 2026",
-      "incident": "An attacker tricked two US employees in customer-facing roles into handing over their Zoho login credentials, then copied Zoho’s customer interaction records. These included contact details and may also have included invoice, payment and contract details.",
+      "incident": "Two employees got phished. An attacker walked off with customer billing records.",
       "response": "“We apologize to our customers for this security lapse.”",
       "stamp": "Our employees got tricked",
       "tags": [
         "technical"
       ],
-      "note": "Zoho said the attacker copied its own records, not the data customers stored in Zoho apps. Customer passwords, card numbers and bank account numbers weren’t exposed, according to Zoho. The company warned that a scammer could cite a real invoice or renewal date to make a fake payment request sound convincing.",
+      "note": "An attacker tricked two US employees in customer-facing roles into handing over their Zoho login credentials, then copied Zoho’s customer interaction records. These included contact details and may also have included invoice, payment and contract details. Zoho said the attacker copied its own records, not the data customers stored in Zoho apps. Customer passwords, card numbers and bank account numbers weren’t exposed, according to Zoho. The company warned that a scammer could cite a real invoice or renewal date to make a fake payment request sound convincing.",
       "apologyDate": "2026-12-30",
       "sources": [
         {
