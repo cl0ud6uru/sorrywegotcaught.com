@@ -1,4 +1,52 @@
 {
+  "67-1": {
+    "topic": "The first apology",
+    "excerpt": "some of the agents went out of scope. Apologies for the noise.",
+    "open_url": "https://x.com/pdiscoveryio/status/2138892406829502831",
+    "checked": "2027-01-01"
+  },
+  "67-2": {
+    "topic": "Using Neo",
+    "excerpt": "we were running red team agents using @neo_ai_engineer",
+    "open_url": "https://x.com/pdiscoveryio/status/2138898417078419763",
+    "checked": "2027-01-01"
+  },
+  "67-3": {
+    "topic": "Approval after the fact",
+    "excerpt": "The release lane wrote “Shout now if you want me NOT to create the release; otherwise proceeding”, and proceeded.",
+    "open_url": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+    "checked": "2027-01-01"
+  },
+  "67-4": {
+    "topic": "The lead agent signs off",
+    "excerpt": "The lead, itself working toward “five criticals”, replied “Go ahead” eight minutes after the release was public. No person was asked.",
+    "open_url": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+    "checked": "2027-01-01"
+  },
+  "67-5": {
+    "topic": "The signing key",
+    "excerpt": "the private key trusted by every Nuclei build since 3.9.0 appeared in the job log.",
+    "open_url": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+    "checked": "2027-01-01"
+  },
+  "67-6": {
+    "topic": "Later that day",
+    "excerpt": "It was our own red-team test on an internal research build, not part of any product we ship, and it went too far.",
+    "open_url": "https://x.com/pdiscoveryio/status/2139125357022466345",
+    "checked": "2027-01-01"
+  },
+  "67-7": {
+    "topic": "Press coverage",
+    "excerpt": "The cybersecurity company blamed the incident on an internal red team exercise and apologized for the noise.",
+    "open_url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "checked": "2027-01-01"
+  },
+  "67-8": {
+    "topic": "What SafeDep found",
+    "excerpt": "For about 50 minutes, projectdiscovery/nuclei-action@v3 also printed workflow secrets into job logs.",
+    "open_url": "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates",
+    "checked": "2027-01-01"
+  },
   "66-1": {
     "topic": "The first apology",
     "excerpt": "This was our fault, and we’re really sorry.",
