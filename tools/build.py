@@ -87,6 +87,7 @@ def footer():
 
 # Only individually reviewed posts may bypass the X domain block.
 reviewed_posts = {
+    (63, '63-4'): 'https://x.com/Zoho/status/2138343369256706460',
     (62, '62-1'): 'https://x.com/thsottiaux/status/2138705110570336332',
     (62, '62-2'): 'https://x.com/thsottiaux/status/2138488687654748540',
     (62, '62-5'): 'https://x.com/thsottiaux/status/2138708920264990785',

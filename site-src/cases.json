@@ -80,7 +80,7 @@
       "tags": [
         "technical"
       ],
-      "note": "An attacker tricked two US employees in customer-facing roles into handing over their Zoho login credentials, then copied Zoho’s customer interaction records. These included contact details and may also have included invoice, payment and contract details. Zoho said the attacker copied its own records, not the data customers stored in Zoho apps. Customer passwords, card numbers and bank account numbers weren’t exposed, according to Zoho. The company warned that a scammer could cite a real invoice or renewal date to make a fake payment request sound convincing.",
+      "note": "An attacker tricked two US employees in customer-facing roles into handing over their Zoho login credentials, then copied Zoho’s customer interaction records. These included contact details and may also have included invoice, payment and contract details. Zoho said the attacker copied its own records, not the data customers stored in Zoho apps. Customer passwords, card numbers and bank account numbers weren’t exposed, according to Zoho. The company warned that a scammer could cite a real invoice or renewal date to make a fake payment request sound convincing. The X announcement never says sorry. The apology is at the bottom of the blog notice.",
       "apologyDate": "2026-12-30",
       "sources": [
         {
@@ -94,6 +94,10 @@
         {
           "id": "63-3",
           "label": "India Today · Krishna Goswami"
+        },
+        {
+          "id": "63-4",
+          "label": "Zoho · X"
         }
       ]
     },

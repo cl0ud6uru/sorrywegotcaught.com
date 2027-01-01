@@ -36,8 +36,11 @@ for c in rows:
         'https://x.com/thsottiaux/status/2138488687654748540',
         'https://x.com/thsottiaux/status/2138708920264990785',
     ] if n == '62' else []
+    if n == '63':
+        expected_posts = ['https://x.com/Zoho/status/2138343369256706460']
+        assert items[-1].select_one('a.original')['href'] == expected_posts[0]
     assert [u for u in outbound if urlsplit(u).hostname == 'x.com'] == expected_posts, n
-    if expected_posts:
+    if n == '62':
         assert [item.select_one('a.original')['href'] for item in items[:len(expected_posts)]] == expected_posts
     checked_html = html
     for post in expected_posts:
