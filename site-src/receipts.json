@@ -1,4 +1,46 @@
 {
+  "66-1": {
+    "topic": "The first apology",
+    "excerpt": "This was our fault, and we’re really sorry.",
+    "open_url": "https://37signals.com/notice/2026-12-30",
+    "checked": "2027-01-01"
+  },
+  "66-2": {
+    "topic": "How the scanner was silenced",
+    "excerpt": "we added a note telling our scanner to ignore it, “development-only token”, and merged that change two minutes later without a review.",
+    "open_url": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "checked": "2027-01-01"
+  },
+  "66-3": {
+    "topic": "Closed accounts kept anyway",
+    "excerpt": "43,668 of the 75,868 accounts were already closed, and 37,707 of those had never paid us.",
+    "open_url": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "checked": "2027-01-01"
+  },
+  "66-4": {
+    "topic": "The explanation",
+    "excerpt": "Every mistake here was a reasonable call by someone who knew what they were doing.",
+    "open_url": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "checked": "2027-01-01"
+  },
+  "66-5": {
+    "topic": "The next line of defense",
+    "excerpt": "we’re leaning harder on automated checks and AI reviewers to challenge our work, and dismissing one will take more than a note in the code.",
+    "open_url": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "checked": "2027-01-01"
+  },
+  "66-6": {
+    "topic": "The disclosure on X",
+    "excerpt": "A production billing secret key was mistakenly committed to Fizzy during development.",
+    "open_url": "https://x.com/dhh/status/2139015616312861131",
+    "checked": "2027-01-01"
+  },
+  "66-7": {
+    "topic": "DHH’s apology",
+    "excerpt": "There's no excuse for the human error that lead to this and even less for the compounding errors that left it unresolved so long.",
+    "open_url": "https://x.com/dhh/status/2139017003025432986",
+    "checked": "2027-01-01"
+  },
   "64-1": {
     "topic": "The apology on X",
     "excerpt": "I want to personally apologize for them.",

@@ -1485,6 +1485,65 @@
           "label": "bit-tech · Sony BMG’s letter"
         }
       ]
+    },
+    {
+      "number": 66,
+      "company": "37signals",
+      "person": "37signals and DHH",
+      "date": "30 Dec 2026",
+      "incident": "Published a live billing key in Fizzy’s code. It stayed public for over a year.",
+      "response": "“This was our fault, and we’re really sorry.”",
+      "stamp": "Every call was reasonable",
+      "tags": [
+        "technical",
+        "should-have",
+        "on-me"
+      ],
+      "note": "37signals used the same billing key for Fizzy in development and production. The day after Fizzy’s code went public in December 2025, someone noticed the key looked out of place. They told the scanner to ignore the key with the note “development-only token” and merged that change two minutes later, with no review. Over a year later, on Dec. 30, 2026, an attacker used the key to read 75,868 accounts across all its products, including names, emails, and some billing addresses and partial card details. Two notes contained bank account numbers. More than half the accounts were already closed. The first monitoring alert went to one person, who was asleep. In its postmortem, 37signals said it’s now leaning harder on AI reviewers.",
+      "receipt": "“Every mistake here was a reasonable call by someone who knew what they were doing.”",
+      "apologyDate": "2026-12-30",
+      "timeline": [
+        {
+          "date": "2026-12-30",
+          "label": "22:06 UTC · The customer notice",
+          "text": "37signals apologized in the notice to customers: “This was our fault, and we’re really sorry.”"
+        },
+        {
+          "date": "2027-01-01",
+          "label": "15:12 UTC · DHH on X",
+          "text": "“There's no excuse for the human error that lead to this and even less for the compounding errors that left it unresolved so long. I'm very sorry we let this happen.”"
+        }
+      ],
+      "sources": [
+        {
+          "id": "66-1",
+          "label": "37signals · Customer notice"
+        },
+        {
+          "id": "66-2",
+          "label": "37signals · Postmortem"
+        },
+        {
+          "id": "66-3",
+          "label": "37signals · Postmortem"
+        },
+        {
+          "id": "66-4",
+          "label": "37signals · Postmortem"
+        },
+        {
+          "id": "66-5",
+          "label": "37signals · Postmortem"
+        },
+        {
+          "id": "66-6",
+          "label": "DHH · X"
+        },
+        {
+          "id": "66-7",
+          "label": "DHH · X"
+        }
+      ]
     }
   ]
 }
