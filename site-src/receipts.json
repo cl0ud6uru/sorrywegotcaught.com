@@ -1,4 +1,28 @@
 {
+  "64-1": {
+    "topic": "The apology on X",
+    "excerpt": "I want to personally apologize for them.",
+    "open_url": "https://x.com/AnthropicAI/status/2138823724597948788",
+    "checked": "2027-01-01"
+  },
+  "64-2": {
+    "topic": "What went to Sift",
+    "excerpt": "Sift doesn't need all this data, and we shouldn't have sent it.",
+    "open_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "checked": "2027-01-01"
+  },
+  "64-3": {
+    "topic": "Headline only",
+    "excerpt": "Anthropic to audit data practices, vendor ties after privacy incidents",
+    "open_url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
+    "checked": "2027-01-01"
+  },
+  "64-4": {
+    "topic": "The private chat title",
+    "excerpt": "It carried the title of a private chat: “B12 and pins and needles relief.”",
+    "open_url": "https://www.implicator.ai/claude-chat-titles-sift-fraud-firm/",
+    "checked": "2027-01-01"
+  },
   "62-1": {
     "topic": "What happened to the uploads",
     "excerpt": "The data reaches the servers, after which it goes unused.",
@@ -51,6 +75,30 @@
     "topic": "What they told X",
     "excerpt": "We recently identified a security incident involving certain customer information.",
     "open_url": "https://x.com/Zoho/status/2138343369256706460",
+    "checked": "2027-01-01"
+  },
+  "65-1": {
+    "topic": "Her objection",
+    "excerpt": "I did NOT agree to this.",
+    "open_url": "https://www.dexerto.com/twitch/totalbiscuits-widow-calls-out-twitch-over-ghoulish-redesign-of-iconic-lul-emote-3440167/",
+    "checked": "2027-01-01"
+  },
+  "65-2": {
+    "topic": "The rollback",
+    "excerpt": "Twitch has taken down its newly created LUL emotes and apologized publicly to Genna Bain.",
+    "open_url": "https://www.sportskeeda.com/us/streamers/news-twitch-rolls-back-lul-emote-update-apologizes-totalbiscuit-s-widow-genna-bain-controversy",
+    "checked": "2027-01-01"
+  },
+  "65-3": {
+    "topic": "Her reaction to the redesign",
+    "excerpt": "I have not yet seen the other versions of the LUL emote available via stream streak unlocks, but this is ghoulish.",
+    "open_url": "https://x.com/GennaBain/status/2138012553863446999",
+    "checked": "2027-01-01"
+  },
+  "65-4": {
+    "topic": "The apology and removal",
+    "excerpt": "We sincerely apologize and have now removed them, and will connect with you directly.",
+    "open_url": "https://x.com/TwitchSupport/status/2138333354718314942",
     "checked": "2027-01-01"
   },
   "61-1": {
