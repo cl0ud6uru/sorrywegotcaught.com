@@ -14,7 +14,7 @@ def archive_order(cases):
             # Month-only clippings follow exact days. Use the end of a range.
             month = datetime.strptime(c['date'].split('–')[-1], '%b %Y')
             return -month.year, -month.month, 0, c['number']
-        return -day.year, -day.month, -day.day, c['number']
+        return -day.year, -day.month, -day.day, 0 if c.get('firstOnSameDay') else 1, c['number']
     return sorted(cases, key=key)
 
 

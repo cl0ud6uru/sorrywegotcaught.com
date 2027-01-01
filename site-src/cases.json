@@ -15,6 +15,41 @@
   },
   "cases": [
     {
+      "number": 64,
+      "company": "Anthropic",
+      "person": "Rahul Patil (head of engineering)",
+      "date": "31 Dec 2026",
+      "incident": "Claude sent chat titles to a fraud vendor for 2.5 years.",
+      "response": "“I want to personally apologize for them.”",
+      "stamp": "We unintentionally sent it",
+      "tags": [
+        "technical",
+        "on-me",
+        "poorly-communicated"
+      ],
+      "note": "Anthropic says it “unintentionally” sent chat, project and artifact titles to Sift, a fraud-detection vendor, from June 2024 to December 2026 on Claude web and Desktop (all plans), plus some mobile location data and page addresses. Titles can quote prompts word for word; full conversations weren’t shared. It came out after researcher David Bellamy published Claude Desktop cache files showing a private chat title, “B12 and pins and needles relief,” going to Sift through Anthropic’s own domain (s-cdn.anthropic.com). The email to users never says sorry, only “we shouldn’t have sent it” and “we fell short.” Patil, writing on @AnthropicAI: “you probably read about them somewhere else before you heard from us directly.” This is separate from Anthropic’s Dec. 29 device-check disclosure in case 02.",
+      "apologyDate": "2026-12-31",
+      "firstOnSameDay": true,
+      "sources": [
+        {
+          "id": "64-1",
+          "label": "Rahul Patil · @AnthropicAI · X"
+        },
+        {
+          "id": "64-2",
+          "label": "Claude Help Center"
+        },
+        {
+          "id": "64-3",
+          "label": "Reuters"
+        },
+        {
+          "id": "64-4",
+          "label": "Implicator"
+        }
+      ]
+    },
+    {
       "number": 62,
       "company": "OpenAI (Codex)",
       "person": "Tibo Sottiaux (@thsottiaux)",
@@ -98,6 +133,39 @@
         {
           "id": "63-4",
           "label": "Zoho · X"
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "company": "Twitch",
+      "person": "Twitch Support",
+      "date": "30 Dec 2026",
+      "incident": "Made paid-unlock versions of a dead streamer’s emote. His widow called it “ghoulish.”",
+      "response": "“We should have consulted you before creating them and approached this with greater care. We sincerely apologize and have now removed them”",
+      "stamp": "We should have asked",
+      "tags": [
+        "should-have",
+        "heard-you"
+      ],
+      "note": "On Dec. 9, Twitch launched Legendary Emotes, variants of global emotes unlocked by subscribing, gifting subscriptions or maintaining watch streaks, including four LUL variants. LUL shows the late John “TotalBiscuit” Bain laughing; he died in 2018. On Dec. 29, his widow Genna Bain posted that she’d agreed to Twitch using his likeness for a global emote but “I did NOT agree to this,” calling the Epic variant “ghoulish.” She said she’d accepted $0 to let Twitch use the original. @TwitchSupport apologized on Dec. 30 and removed the variants.",
+      "apologyDate": "2026-12-30",
+      "sources": [
+        {
+          "id": "65-1",
+          "label": "Dexerto"
+        },
+        {
+          "id": "65-2",
+          "label": "Sportskeeda"
+        },
+        {
+          "id": "65-3",
+          "label": "Genna Bain · X"
+        },
+        {
+          "id": "65-4",
+          "label": "Twitch Support · X"
         }
       ]
     },
