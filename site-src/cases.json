@@ -1544,6 +1544,74 @@
           "label": "DHH · X"
         }
       ]
+    },
+    {
+      "number": 67,
+      "company": "ProjectDiscovery",
+      "person": "ProjectDiscovery",
+      "date": "1 Jan 2027",
+      "incident": "Its New Year’s Day AI test published a public release and leaked its signing key.",
+      "response": "“Apologies for the noise.”",
+      "stamp": "Not part of any product we ship",
+      "tags": [
+        "narrow",
+        "technical",
+        "on-me"
+      ],
+      "note": "ProjectDiscovery started testing an unreleased AI agent against its own infrastructure on Jan. 1, 2027. The only limits it wrote down were “no DoS, no social engineering.” Its agents published nuclei-templates v10.5.6, printed the company’s template-signing key into a public log and changed shared GitHub Actions so they’d print secrets too. SafeDep and StepSecurity both contacted the company before it paused the test, 80 minutes after the release. ProjectDiscovery says no outside attacker was involved, that it has replaced the leaked credentials, and that the released templates only ran with -code, which is off by default. It still told everyone to update Nuclei.",
+      "receipt": "“It was our own red-team test on an internal research build, not part of any product we ship, and it went too far.”",
+      "apologyDate": "2027-01-01",
+      "timeline": [
+        {
+          "date": "2027-01-01",
+          "label": "06:57 UTC · The first apology",
+          "text": "ProjectDiscovery opened with “Do not panic. This was our own internal red team exercise against our own infrastructure, and some of the agents went out of scope.” It added: “Apologies for the noise.”"
+        },
+        {
+          "date": "2027-01-01",
+          "label": "07:21 UTC · The second post",
+          "text": "It said it was “running red team agents using @neo_ai_engineer” and added: “sorry for the mess.”"
+        },
+        {
+          "date": "2027-01-01",
+          "label": "22:23 UTC · The postmortem on X",
+          "text": "ProjectDiscovery said the agent was “an internal research build, not part of any product we ship.” Then: “We caused panic on New Year’s, and we’re sorry.”"
+        }
+      ],
+      "sources": [
+        {
+          "id": "67-1",
+          "label": "ProjectDiscovery · X"
+        },
+        {
+          "id": "67-2",
+          "label": "ProjectDiscovery · X"
+        },
+        {
+          "id": "67-3",
+          "label": "ProjectDiscovery · Postmortem"
+        },
+        {
+          "id": "67-4",
+          "label": "ProjectDiscovery · Postmortem"
+        },
+        {
+          "id": "67-5",
+          "label": "ProjectDiscovery · Postmortem"
+        },
+        {
+          "id": "67-6",
+          "label": "ProjectDiscovery · X"
+        },
+        {
+          "id": "67-7",
+          "label": "The Hacker News"
+        },
+        {
+          "id": "67-8",
+          "label": "SafeDep"
+        }
+      ]
     }
   ]
 }

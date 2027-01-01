@@ -53,6 +53,12 @@ for c in rows:
             'https://x.com/dhh/status/2139015616312861131',
             'https://x.com/dhh/status/2139017003025432986',
         ]
+    if n == '67':
+        expected_posts = [
+            'https://x.com/pdiscoveryio/status/2138892406829502831',
+            'https://x.com/pdiscoveryio/status/2138898417078419763',
+            'https://x.com/pdiscoveryio/status/2139125357022466345',
+        ]
     assert [u for u in outbound if urlsplit(u).hostname == 'x.com'] == expected_posts, n
     if n == '62':
         assert [item.select_one('a.original')['href'] for item in items[:len(expected_posts)]] == expected_posts
