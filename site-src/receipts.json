@@ -29,6 +29,24 @@
     "open_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
     "checked": "2026-12-31"
   },
+  "63-1": {
+    "topic": "The company notice",
+    "excerpt": "We apologize to our customers for this security lapse.",
+    "open_url": "https://www.zoho.com/blog/general/security-notice.html",
+    "checked": "2027-01-01"
+  },
+  "63-2": {
+    "topic": "The phishing risk",
+    "excerpt": "Zoho has warned its customers that malicious actors could use the stolen customer details in targeted phishing attacks.",
+    "open_url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-data-breach-hackers-customer-records-11027843/",
+    "checked": "2027-01-01"
+  },
+  "63-3": {
+    "topic": "Personal and billing details",
+    "excerpt": "Chennai-based software company Zoho has confirmed a data breach that exposed the personal and billing details of some customers.",
+    "open_url": "https://www.indiatoday.in/technology/news/story/zoho-confirms-data-breach-hackers-compromise-two-employee-accounts-to-access-customer-records-3072353-2026-12-31",
+    "checked": "2027-01-01"
+  },
   "61-1": {
     "topic": "Nov. 8 · First apology to staff",
     "excerpt": "I am deeply sorry.",
